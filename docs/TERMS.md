@@ -12,14 +12,14 @@ the products.
 
 ## 1. About Mocton Agency
 
-Mocton Agency is an independent digital studio that builds ready-to-run AI
+Mocton Agency is an independent digital studio that builds ready to run AI
 workflows and digital products. Product descriptions on the Site are provided
 for information. Prices, availability, and product details may change, and may
 differ between sales platforms.
 
-## 2. Purchases through third-party platforms
+## 2. Purchases through third party platforms
 
-Mocton products are sold through third-party platforms, which may include
+Mocton products are sold through third party platforms, which may include
 Gumroad, Whop, and Agensi. When you buy through one of those platforms, that
 platform's terms, payment processing, taxes, delivery, and refund rules also
 apply. Please review the platform's terms before purchasing.
@@ -31,7 +31,7 @@ unauthorized sellers.
 ## 3. License to use digital products
 
 Unless a product states otherwise in its own license file, when you buy a
-Mocton digital product you receive a non-exclusive, non-transferable license
+Mocton digital product you receive a nonexclusive, nontransferable license
 to use it for your own work, including commercial work for your own business
 or clients.
 
@@ -47,17 +47,17 @@ The code in this public website repository is licensed separately under the
 MIT License. See [LICENSE.md](LICENSE.md). That MIT License applies to the
 website code in this repository. It does not license paid Mocton products,
 and it does not license the Mocton name or logo. See
-[BRAND-USAGE.md](BRAND-USAGE.md).
+[Brand Usage](BRAND-USAGE.md).
 
 ## 4. No guaranteed results
 
-Mocton products are tools and workflows. We work to validate and test-run
+Mocton products are tools and workflows. We work to validate and test run
 products before listing them, but we do not guarantee any particular result,
 income, ranking, security outcome, or business outcome from using them.
-Results depend on your inputs, environment, third-party services, and how
+Results depend on your inputs, environment, third party services, and how
 you use the product.
 
-Security-related products are educational and assistive tools. They do not
+Security related products are educational and assistive tools. They do not
 replace professional security review, and they must only be used on systems
 you own or are explicitly authorized to test.
 
@@ -71,11 +71,11 @@ You agree not to use the Site or Mocton products to:
 - distribute malware, spam, or deceptive content;
 - misrepresent your identity or your affiliation with Mocton Agency.
 
-## 6. Third-party services and links
+## 6. Third party services and links
 
-The Site links to third-party websites and services. We do not control those
+The Site links to third party websites and services. We do not control those
 services and are not responsible for their content, availability, or
-policies. Your use of a third-party service is governed by that service's own
+policies. Your use of a third party service is governed by that service's own
 terms and privacy policy.
 
 ## 7. Availability and changes
@@ -100,7 +100,7 @@ limited under applicable law, or your mandatory consumer rights.
 ## 9. Refunds
 
 Refunds are handled under our [Refund Policy](REFUND.md) and, where a
-purchase was made through a third-party platform, that platform's refund
+purchase was made through a third party platform, that platform's refund
 rules.
 
 ## 10. Privacy

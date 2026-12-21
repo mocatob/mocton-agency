@@ -49,7 +49,7 @@ Please contact mocatobaco@gmail.com for written permission before:
 - using "Mocton" in your business name, product name, domain name, or
   social media handle;
 - modifying the logo, including changing its colors, proportions, or the
-  M-in-O mark, or combining it with other marks;
+  M in O mark, or combining it with other marks;
 - using the brand in a way that could confuse people about the source of a
   product or service.
 
@@ -70,7 +70,7 @@ When permission is given, please:
 
 - use the logo files as provided, without stretching or recoloring them;
 - keep clear space around the logo so it stays readable;
-- place the dark-background logo on a dark background, as designed;
+- place the dark background logo on a dark background, as designed;
 - do not add effects that make the mark hard to recognize.
 
 ## 6. Questions

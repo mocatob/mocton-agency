@@ -5,7 +5,7 @@ The code in this repository is licensed under the MIT License below.
 This license applies to the website code in this repository. It does not
 license paid Mocton products, and it does not license the Mocton name,
 logo, or brand assets in the `assets/` folder. See
-[BRAND-USAGE.md](BRAND-USAGE.md).
+[Brand Usage](BRAND-USAGE.md).
 
 ---
 

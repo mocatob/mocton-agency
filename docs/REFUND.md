@@ -7,9 +7,9 @@ Contact: mocatobaco@gmail.com
 This policy explains how refund requests for Mocton digital products are
 handled.
 
-## 1. Purchases through third-party platforms
+## 1. Purchases through third party platforms
 
-Mocton products are sold through third-party platforms, which may include
+Mocton products are sold through third party platforms, which may include
 Gumroad, Whop, and Agensi. Each platform has its own refund rules and
 process, and those rules apply to purchases made on that platform. In many
 cases the fastest route is to request the refund through the platform where
@@ -43,7 +43,7 @@ not allow them, for example when:
 - the product does not produce a particular business result. Mocton
   products are tools and workflows, and results are not guaranteed. See our
   [Terms of Use](TERMS.md);
-- the problem is caused by a third-party service, account, or environment
+- the problem is caused by a third party service, account, or environment
   outside our control, and the product itself works as described;
 - the purchase was made from an unauthorized seller rather than an official
   Mocton store.

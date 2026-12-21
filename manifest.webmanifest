@@ -1,7 +1,7 @@
 {
   "name": "Mocton Agency",
   "short_name": "Mocton",
-  "description": "Ready-to-run AI workflows and digital products. Not raw prompts.",
+  "description": "Ready to run AI workflows and digital products. Not raw prompts.",
   "start_url": ".",
   "scope": ".",
   "display": "standalone",

@@ -20,9 +20,9 @@ such as your IP address, browser type, and the pages requested, in server
 logs. That processing is governed by the hosting provider's own privacy
 policy.
 
-## 2. Purchases on third-party platforms
+## 2. Purchases on third party platforms
 
-Mocton products are sold through third-party platforms, which may include
+Mocton products are sold through third party platforms, which may include
 Gumroad, Whop, and Agensi. When you buy a product, the platform collects and
 processes your payment and account information under its own privacy policy.
 Mocton Agency does not receive or store your full payment card details.

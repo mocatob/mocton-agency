@@ -5,7 +5,7 @@ Contact: mocatobaco@gmail.com
 
 This guide describes the Mocton Agency brand so it stays consistent
 everywhere. It is a usage guide, not a claim of registered trademark
-status. Permission rules live in [BRAND-USAGE.md](BRAND-USAGE.md).
+status. Permission rules live in [Brand Usage](BRAND-USAGE.md).
 
 ## 1. The mark
 
@@ -24,7 +24,7 @@ small lime dot at the center of the M. It sits on a dark background.
 | --- | --- |
 | `assets/logo-mocton.svg` | Primary logo, mark + MOCTON AGENCY wordmark, dark background |
 | `assets/icon-mocton.svg` | Mark only: favicon, avatar, app icon |
-| `assets/logo-mocton-mono.svg` | Single-color mark, transparent background: stamps, print, filings |
+| `assets/logo-mocton-mono.svg` | Single color mark, transparent background: stamps, print, filings |
 | `assets/logo-mocton.png` | Raster primary logo, 1024×1024 |
 | `assets/icon-mocton.png` | Raster icon, 512×512 |
 | `assets/cover-mocton.png` | Social cover, 1600×900 |
@@ -56,7 +56,7 @@ the default reading combination.
 
 ## 5. Typography
 
-- Interface and wordmark: system sans stack ("Segoe UI", system-ui,
+- Interface and wordmark: system sans stack ("Segoe UI",
   Roboto, Helvetica, Arial), bold weights for headings.
 - Wordmark: MOCTON in bold capitals with wide letter spacing, AGENCY
   smaller beneath it between two short lime rules.

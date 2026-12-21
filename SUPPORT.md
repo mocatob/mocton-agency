@@ -30,5 +30,5 @@ subject line.
 
 ## Never send us
 
-Passwords, private keys, seed phrases, one-time codes, identity
+Passwords, private keys, seed phrases, one time codes, identity
 documents, or full payment card numbers. We will never ask for them.

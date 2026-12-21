@@ -39,13 +39,13 @@ In scope:
 
 Out of scope:
 
-- third-party platforms (Gumroad, Whop, Agensi, GitHub), report those
+- third party platforms (Gumroad, Whop, Agensi, GitHub), report those
   to the platform directly;
-- social engineering, spam, or denial-of-service testing;
+- social engineering, spam, or denial of service testing;
 - issues that require physical access or a compromised device.
 
 ## Safe harbor
 
-Good-faith research that follows this policy, avoids harming users,
+Good faith research that follows this policy, avoids harming users,
 and does not access data beyond what is needed to prove an issue will
 not be treated as hostile by Mocton Agency.

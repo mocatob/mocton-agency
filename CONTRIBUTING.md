@@ -7,12 +7,12 @@ holds a single static site, no build step, no dependencies.
 
 - The site code is MIT licensed (see [LICENSE](LICENSE)). The Mocton
   name, logo, and brand assets are **not** MIT licensed; see
-  [docs/BRAND-USAGE.md](docs/BRAND-USAGE.md). Contributions must not
+  [Brand Usage](docs/BRAND-USAGE.md). Contributions must not
   reuse the brand for other projects.
 - Keep claims honest. No invented testimonials, sales numbers, client
   logos, or income promises. Mockups, demos, and example scores must be
   labelled as what they are.
-- Keep the site dependency-free: plain HTML, CSS, and JavaScript in
+- Keep the site dependency free: plain HTML, CSS, and JavaScript in
   `index.html` and `demos/`. No trackers, no external fonts or scripts.
 - Respect `prefers-reduced-motion` for any new animation.
 - English only on the public site and in these docs.

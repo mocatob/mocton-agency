@@ -2,19 +2,19 @@
 
 ![Mocton Agency cover](assets/cover-mocton.png)
 
-**Mocton Agency** is an independent digital studio building ready-to-run
+**Mocton Agency** is an independent digital studio building ready to run
 AI workflows and digital products, not raw prompts.
 
 Live site: **https://mocatob.github.io/mocton-agency/**
 
-This repository contains the official website: a dependency-free static
-site with a 20-item build and product catalog (with filters and search),
-an auto-playing showcase slider, live in-browser demos, Services and
+This repository contains the official website: a dependency free static
+site with a 20 item build and product catalog (with filters and search),
+an autoplaying showcase slider, live in browser demos, Services and
 About sections, and links to the official stores.
 
 ## Catalog
 
-One package per problem, validated and test-run before listing:
+One package per problem, validated and test run before listing:
 
 - **Security**, Mocton Bug Hunter, Mocton Thirteen Vault,
   Report That Gets Paid, Mocton SignGuard (open build)
@@ -24,7 +24,7 @@ One package per problem, validated and test-run before listing:
   Mocton Explainer Video, Mocton Shorts Autopilot Factory
 - **Growth**, Mocton PageChange Radar, GEO Visibility Kit,
   Mocton Opportunity Radar, Mocton SEO Content Factory,
-  Mocton Lead Qualification Factory, Mocton WhatsApp Lead-to-Booking
+  Mocton Lead Qualification Factory, Mocton WhatsApp Lead to Booking
 - **Automation & Code**, n8n Lead Machine,
   Mocton Code Review Test Gate, Mocton DevOps Deploy Gate
 
@@ -34,7 +34,7 @@ other stores may differ.
 
 ## Live demos
 
-Working mini-tools running locally in the browser, no signup, nothing
+Working mini tools running locally in the browser, no signup, nothing
 uploaded:
 
 - **PageChange Radar**, `demos/pagechange-radar.html`
@@ -54,7 +54,7 @@ dot, on a dark background. Vector masters:
 
 - `assets/logo-mocton.svg`, primary logo with wordmark
 - `assets/icon-mocton.svg`, mark only (favicon, avatar)
-- `assets/logo-mocton-mono.svg`, single-color mark, transparent
+- `assets/logo-mocton-mono.svg`, single color mark, transparent
 - `assets/logo-mocton.png` (1024×1024), `assets/icon-mocton.png`
   (512×512), `assets/cover-mocton.png` (1600×900), raster exports
 
@@ -70,7 +70,7 @@ See the [Brand Guide](docs/BRAND-GUIDE.md) and
 index.html            Home page: hero, showcase, catalog, demos,
                       services, about, stores, FAQ
 404.html              Branded not-found page
-demos/                Live in-browser demo tools
+demos/                Live in browser demo tools
 assets/               Logo masters (SVG + PNG) and cover
 docs/                 Terms, Privacy, Refund, Brand Usage/Guide, License
 sitemap.xml           Search engine sitemap

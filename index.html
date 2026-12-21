@@ -46,6 +46,63 @@
   .hero-logo{width:100%;max-width:460px;justify-self:center;border-radius:28px;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.55)}
   .hero-note{margin-top:22px;color:var(--muted);font-size:14px}
   .hero-note b{color:var(--bone)}
+  /* hero auto slider */
+  .hero-slider{position:relative;width:100%;max-width:480px;justify-self:center;border-radius:28px;border:1px solid var(--line);background:linear-gradient(180deg,var(--panel2),var(--panel));box-shadow:0 30px 80px rgba(0,0,0,.55);overflow:hidden;aspect-ratio:1/1.04}
+  .slide{position:absolute;inset:0;padding:30px 30px 64px;display:flex;flex-direction:column;opacity:0;visibility:hidden;transform:translateX(36px) scale(.985);transition:opacity .7s ease,transform .7s ease,visibility 0s linear .7s;pointer-events:none}
+  .slide.active{opacity:1;visibility:visible;transform:none;pointer-events:auto;transition:opacity .7s ease,transform .7s ease}
+  .slide .kicker{color:var(--lime);letter-spacing:.26em;font-size:11px;font-weight:800;text-transform:uppercase}
+  .slide h3{font-size:30px;line-height:1.15;margin:10px 0 8px}
+  .slide p{color:var(--muted);font-size:15px}
+  .slide .go{margin-top:auto;color:var(--lime);font-weight:800;font-size:15px}
+  .slide .go:hover{text-decoration:underline}
+  .slide-brand{align-items:center;text-align:center;justify-content:center;padding-bottom:64px}
+  .slide-brand img{width:78%;border-radius:22px;margin-bottom:6px;animation:floaty 5s ease-in-out infinite}
+  @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+  /* animated work mockups (CSS video loop) */
+  .mock{margin-top:20px;background:#060a12;border:1px solid var(--line);border-radius:16px;padding:16px;font-size:13.5px;position:relative;overflow:hidden}
+  .mock .bar{display:flex;gap:6px;margin-bottom:14px}
+  .mock .bar i{width:10px;height:10px;border-radius:50%;background:#24365a}
+  .mock .bar i:first-child{background:var(--lime)}
+  .row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;margin-top:8px;background:rgba(255,255,255,.02)}
+  .row .dim{color:var(--muted)}
+  .pill{font-size:11px;font-weight:800;letter-spacing:.08em;padding:3px 9px;border-radius:999px;white-space:nowrap}
+  .pill.ok{background:rgba(198,241,53,.16);color:var(--lime)}
+  .pill.warn{background:rgba(255,92,40,.18);color:#ff8a5c}
+  .pill.info{background:rgba(38,84,255,.22);color:#8fb0ff}
+  .scanline{position:absolute;left:0;right:0;height:44px;top:-50px;background:linear-gradient(180deg,transparent,rgba(198,241,53,.14),transparent);animation:scan 2.6s ease-in-out infinite}
+  @keyframes scan{0%{top:-50px}55%,100%{top:110%}}
+  .meter{height:9px;border-radius:99px;background:#16233c;margin-top:12px;overflow:hidden}
+  .meter i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--cobalt),var(--lime));animation:fill 2.8s ease-in-out infinite alternate}
+  @keyframes fill{from{width:18%}to{width:86%}}
+  .chart{display:flex;align-items:flex-end;gap:8px;height:86px;margin-top:14px}
+  .chart i{flex:1;border-radius:6px 6px 0 0;background:linear-gradient(180deg,var(--lime),rgba(198,241,53,.25));animation:grow 2.4s ease-in-out infinite alternate;transform-origin:bottom}
+  .chart i:nth-child(1){height:34%}.chart i:nth-child(2){height:52%;animation-delay:.2s}.chart i:nth-child(3){height:44%;animation-delay:.4s}.chart i:nth-child(4){height:78%;animation-delay:.6s}.chart i:nth-child(5){height:64%;animation-delay:.8s}.chart i:nth-child(6){height:92%;animation-delay:1s}
+  @keyframes grow{from{transform:scaleY(.55)}to{transform:scaleY(1)}}
+  .chat{display:grid;gap:9px;margin-top:6px}
+  .bubble{max-width:84%;padding:10px 14px;border-radius:16px;background:#14213a;color:var(--bone);animation:pop 3.2s ease-in-out infinite}
+  .bubble.me{justify-self:end;background:rgba(198,241,53,.18);animation-delay:.7s}
+  .bubble.booked{justify-self:start;border:1px solid rgba(198,241,53,.5);animation-delay:1.4s}
+  @keyframes pop{0%,100%{opacity:.45;transform:translateY(4px)}18%,82%{opacity:1;transform:none}}
+  .shield{width:74px;height:74px;margin:8px auto 4px;border-radius:50%;border:2px solid var(--lime);display:grid;place-items:center;font-size:30px;color:var(--lime);animation:pulse 2.2s ease-in-out infinite}
+  @keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(198,241,53,.35)}50%{box-shadow:0 0 0 16px rgba(198,241,53,0)}}
+  .slider-ui{position:absolute;left:0;right:0;bottom:0;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;background:linear-gradient(180deg,transparent,rgba(4,7,12,.85))}
+  .dots{display:flex;gap:8px}
+  .dots button{width:26px;height:5px;border:0;border-radius:99px;background:#2a3d63;cursor:pointer;padding:0;transition:background .3s}
+  .dots button.on{background:var(--lime)}
+  .arrows{display:flex;gap:8px}
+  .arrows button{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:rgba(11,18,32,.8);color:var(--bone);cursor:pointer;font-size:16px;line-height:1}
+  .arrows button:hover{border-color:var(--lime);color:var(--lime)}
+  .progress{position:absolute;top:0;left:0;height:3px;background:var(--lime);width:0}
+  .progress.run{animation:prog 4.5s linear forwards}
+  @keyframes prog{from{width:0}to{width:100%}}
+  @media(prefers-reduced-motion:reduce){.slide,.slide-brand img,.scanline,.meter i,.chart i,.bubble,.shield,.progress.run{animation:none!important;transition:none}}
+  /* showcase slider below hero */
+  .showcase-slider{max-width:1020px;aspect-ratio:16/7.2;margin:0 auto}
+  .showcase-slider .slide{display:grid;grid-template-columns:1fr 1fr;column-gap:44px;align-content:center;padding:38px 44px 70px}
+  .showcase-slider .slide .kicker,.showcase-slider .slide h3,.showcase-slider .slide p{grid-column:1}
+  .showcase-slider .slide .mock{grid-column:2;grid-row:1/5;margin-top:0;align-self:center}
+  .showcase-slider .slide .go{grid-column:1;margin-top:18px}
+  @media(max-width:760px){.showcase-slider{aspect-ratio:auto;height:600px}.showcase-slider .slide{grid-template-columns:1fr;padding:28px 24px 70px}.showcase-slider .slide .mock{grid-column:1;grid-row:auto;margin-top:18px}}
   /* sections */
   section{padding:72px 0}
   .sec-head{max-width:680px;margin-bottom:40px}
@@ -132,6 +189,83 @@
       <img class="hero-logo" src="assets/logo-mocton.png" alt="Mocton Agency logo — a futuristic M inside an O with a lime dot">
     </div>
   </div>
+
+  <section id="showcase" style="padding-top:8px">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Showcase</p>
+        <h2>Our builds, in motion</h2>
+        <p>Auto-playing demo slides of real Mocton work — security, monitoring, agent audits, and booking automation. Hover to pause, tap a dot to jump.</p>
+      </div>
+      <div class="hero-slider showcase-slider" id="heroSlider" aria-label="Mocton builds showcase">
+        <div class="progress" id="slideProgress"></div>
+
+        <article class="slide active">
+          <p class="kicker">Build · Security</p>
+          <h3>Mocton SignGuard</h3>
+          <p>A guardian co-sign layer for wallets: risky signatures are explained in plain language and need a second trusted wallet before anything moves.</p>
+          <div class="mock"><div class="scanline"></div>
+            <div class="bar"><i></i><i></i><i></i></div>
+            <div class="shield">✓</div>
+            <div class="row"><span>Unlimited approval request</span><span class="pill warn">BLOCKED</span></div>
+            <div class="row"><span class="dim">Guardian wallet approval</span><span class="pill ok">2 OF 2 SIGNED</span></div>
+            <div class="row"><span class="dim">Risk score</span><span class="pill info">EXPLAINED</span></div>
+          </div>
+          <a class="go" href="https://github.com/mocatob/mocton-signguard" target="_blank" rel="noopener">See the build on GitHub →</a>
+        </article>
+
+        <article class="slide">
+          <p class="kicker">Build · Monitoring</p>
+          <h3>PageChange Radar</h3>
+          <p>Scheduled competitor page checks that diff snapshots, catch price moves, and score what actually matters.</p>
+          <div class="mock">
+            <div class="bar"><i></i><i></i><i></i></div>
+            <div class="row"><span>competitor.example/pricing</span><span class="pill warn">PRICE −18%</span></div>
+            <div class="chart"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="row"><span class="dim">Change importance</span><span class="pill ok">HIGH · ALERT SENT</span></div>
+          </div>
+          <a class="go" href="demos/pagechange-radar.html">Run the live demo →</a>
+        </article>
+
+        <article class="slide">
+          <p class="kicker">Build · Agents</p>
+          <h3>Agent Shield Audit</h3>
+          <p>Scan an agent prompt or tool config for injection holes, leaked secrets, and over-broad tool access — scored in seconds.</p>
+          <div class="mock"><div class="scanline"></div>
+            <div class="bar"><i></i><i></i><i></i></div>
+            <div class="row"><span>Prompt injection surface</span><span class="pill warn">3 FINDINGS</span></div>
+            <div class="row"><span class="dim">Secret leakage check</span><span class="pill ok">CLEAN</span></div>
+            <div class="meter"><i></i></div>
+            <div class="row"><span class="dim">Shield score</span><span class="pill info">86 / 100</span></div>
+          </div>
+          <a class="go" href="demos/agent-shield.html">Run the live demo →</a>
+        </article>
+
+        <article class="slide">
+          <p class="kicker">Build · Growth</p>
+          <h3>WhatsApp Lead-to-Booking</h3>
+          <p>Turn chats into booked appointments: slot picking, booking codes, reminders, and follow-ups that run themselves.</p>
+          <div class="mock">
+            <div class="bar"><i></i><i></i><i></i></div>
+            <div class="chat">
+              <div class="bubble">Hi! Can I book a haircut tomorrow?</div>
+              <div class="bubble me">Of course — 10:00 or 13:30 works. Which one?</div>
+              <div class="bubble booked">✓ Booked · Code BK-7F3A · Reminder set</div>
+            </div>
+          </div>
+          <a class="go" href="demos/whatsapp-booking.html">Run the live demo →</a>
+        </article>
+
+        <div class="slider-ui">
+          <div class="dots" id="slideDots" role="tablist" aria-label="Choose slide"></div>
+          <div class="arrows">
+            <button id="slidePrev" aria-label="Previous slide">‹</button>
+            <button id="slideNext" aria-label="Next slide">›</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <section id="products">
     <div class="wrap">
@@ -344,5 +478,52 @@
   </div>
 </footer>
 
+<script>
+(function(){
+  var slider=document.getElementById('heroSlider');
+  if(!slider) return;
+  var slides=slider.querySelectorAll('.slide');
+  var dotsBox=document.getElementById('slideDots');
+  var progress=document.getElementById('slideProgress');
+  var idx=0, timer=null, DELAY=4500;
+  var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  slides.forEach(function(_,i){
+    var b=document.createElement('button');
+    b.setAttribute('aria-label','Slide '+(i+1));
+    if(i===0)b.className='on';
+    b.addEventListener('click',function(){go(i);restart();});
+    dotsBox.appendChild(b);
+  });
+  var dots=dotsBox.querySelectorAll('button');
+  function go(n){
+    idx=(n+slides.length)%slides.length;
+    slides.forEach(function(s,i){s.classList.toggle('active',i===idx);});
+    dots.forEach(function(d,i){d.classList.toggle('on',i===idx);});
+    if(!reduced){
+      progress.classList.remove('run');
+      void progress.offsetWidth;
+      progress.classList.add('run');
+    }
+  }
+  function restart(){
+    if(reduced) return;
+    clearInterval(timer);
+    timer=setInterval(function(){go(idx+1);},DELAY);
+  }
+  document.getElementById('slidePrev').addEventListener('click',function(){go(idx-1);restart();});
+  document.getElementById('slideNext').addEventListener('click',function(){go(idx+1);restart();});
+  slider.addEventListener('mouseenter',function(){clearInterval(timer);progress.classList.remove('run');});
+  slider.addEventListener('mouseleave',function(){go(idx);restart();});
+  var startX=null;
+  slider.addEventListener('touchstart',function(e){startX=e.touches[0].clientX;},{passive:true});
+  slider.addEventListener('touchend',function(e){
+    if(startX===null)return;
+    var dx=e.changedTouches[0].clientX-startX;
+    if(Math.abs(dx)>40){go(idx+(dx<0?1:-1));restart();}
+    startX=null;
+  },{passive:true});
+  go(0);restart();
+})();
+</script>
 </body>
 </html>

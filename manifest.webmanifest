@@ -1,0 +1,14 @@
+{
+  "name": "Mocton Agency",
+  "short_name": "Mocton",
+  "description": "Ready-to-run AI workflows and digital products. Not raw prompts.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#070b12",
+  "theme_color": "#070b12",
+  "icons": [
+    { "src": "assets/icon-mocton.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "assets/icon-mocton.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

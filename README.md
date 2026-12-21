@@ -2,29 +2,44 @@
 
 ![Mocton Agency cover](assets/cover-mocton.png)
 
-**Mocton Agency** is an independent digital studio building ready-to-run AI workflows and digital products — not raw prompts.
+**Mocton Agency** is an independent digital studio building ready-to-run
+AI workflows and digital products — not raw prompts.
 
-This repository contains the official Mocton Agency website: a single static page (`index.html`) with the product catalog, agency overview, and links to the official stores.
+Live site: **https://mocatob.github.io/mocton-agency/**
 
-## Products
+This repository contains the official website: a dependency-free static
+site with a 20-item build and product catalog (with filters and search),
+an auto-playing showcase slider, live in-browser demos, Services and
+About sections, and links to the official stores.
 
-Workflow packages for one concrete problem each, validated and test-run before listing:
+## Catalog
 
-- **Security** — Mocton Bug Hunter, Mocton Thirteen Vault, Mocton Agent Shield Audit
-- **Agents** — Mocton Agent Operator Kit, Mocton Agent Autopilot OS
-- **Monitoring** — Mocton PageChange Radar
-- **Video & Design** — Mocton Video Creator, Mocton UI UX Design
-- **Growth** — Mocton WhatsApp Lead-to-Booking Autopilot, and more
+One package per problem, validated and test-run before listing:
+
+- **Security** — Mocton Bug Hunter, Mocton Thirteen Vault,
+  Report That Gets Paid, Mocton SignGuard (open build)
+- **Agents** — Mocton Agent Shield Audit, Mocton Agent Operator Kit,
+  Mocton Agent Autopilot OS
+- **Video & Design** — Mocton Video Creator, Mocton UI UX Design,
+  Mocton Explainer Video, Mocton Shorts Autopilot Factory
+- **Growth** — Mocton PageChange Radar, GEO Visibility Kit,
+  Mocton Opportunity Radar, Mocton SEO Content Factory,
+  Mocton Lead Qualification Factory, Mocton WhatsApp Lead-to-Booking
+- **Automation & Code** — n8n Lead Machine,
+  Mocton Code Review Test Gate, Mocton DevOps Deploy Gate
+
+Showcase slides are animated mockups of the workflow logic, and example
+scores are labelled as examples. Prices on the site are Gumroad prices;
+other stores may differ.
 
 ## Live demos
 
-Working mini-tools from the product line, running locally in the browser:
+Working mini-tools running locally in the browser — no signup, nothing
+uploaded:
 
-- **PageChange Radar demo** — `demos/pagechange-radar.html` — diff page snapshots, extract price moves, score the change
-- **Agent Shield scanner demo** — `demos/agent-shield.html` — risk-score an agent prompt/config for injection holes, secrets, and over-broad tools
-- **WhatsApp Booking demo** — `demos/whatsapp-booking.html` — slot availability, booking codes, and a ready-to-send WhatsApp draft
-
-Live site: https://mocatob.github.io/mocton-agency/
+- **PageChange Radar** — `demos/pagechange-radar.html`
+- **Agent Shield scanner** — `demos/agent-shield.html`
+- **WhatsApp Booking** — `demos/whatsapp-booking.html`
 
 ## Official stores
 
@@ -32,27 +47,57 @@ Live site: https://mocatob.github.io/mocton-agency/
 - Whop: https://whop.com/mocton/
 - Agensi: https://www.agensi.io/skills/mocton-bug-hunter
 
-Prices may differ by platform.
-
 ## Brand
 
-The Mocton mark is a futuristic **M inside an O** with a lime dot, on a dark background.
+The Mocton mark is a futuristic **M inside an open O ring** with a lime
+dot, on a dark background. Vector masters:
 
-- Logo: `assets/logo-mocton.png` (1024×1024)
-- Icon: `assets/icon-mocton.png` (512×512)
-- Cover: `assets/cover-mocton.png` (1600×900)
-- Colors: Ink `#070B12`, Panel `#0B1220`, Bone `#F4F1EA`, Lime `#C6F135`, Cobalt `#2654FF`
+- `assets/logo-mocton.svg` — primary logo with wordmark
+- `assets/icon-mocton.svg` — mark only (favicon, avatar)
+- `assets/logo-mocton-mono.svg` — single-color mark, transparent
+- `assets/logo-mocton.png` (1024×1024), `assets/icon-mocton.png`
+  (512×512), `assets/cover-mocton.png` (1600×900) — raster exports
+
+Colors: Ink `#070B12`, Panel `#0B1220`, Bone `#F4F1EA`,
+Muted `#9FB0C7`, Lime `#C6F135`, Cobalt `#2654FF`.
+
+See the [Brand Guide](docs/BRAND-GUIDE.md) and
+[Brand Usage](docs/BRAND-USAGE.md) rules.
+
+## Repository layout
+
+```text
+index.html            Home page: hero, showcase, catalog, demos,
+                      services, about, stores, FAQ
+404.html              Branded not-found page
+demos/                Live in-browser demo tools
+assets/               Logo masters (SVG + PNG) and cover
+docs/                 Terms, Privacy, Refund, Brand Usage/Guide, License
+sitemap.xml           Search engine sitemap
+robots.txt            Crawler rules
+manifest.webmanifest  Web app manifest
+SECURITY.md           Vulnerability reporting policy
+SUPPORT.md            How to get help
+CONTRIBUTING.md       Contribution rules
+CHANGELOG.md          Dated change history
+```
 
 ## Run locally
-
-Open `index.html` in a browser, or serve the folder:
 
 ```bash
 python3 -m http.server 8000
 # then visit http://localhost:8000
 ```
 
-No build step, no dependencies.
+No build step, no dependencies, no trackers.
+
+## Docs and policies
+
+- [Terms of Use](docs/TERMS.md) · [Privacy Policy](docs/PRIVACY.md) ·
+  [Refund Policy](docs/REFUND.md)
+- [Brand Usage](docs/BRAND-USAGE.md) · [Brand Guide](docs/BRAND-GUIDE.md)
+- [Security](SECURITY.md) · [Support](SUPPORT.md) ·
+  [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md)
 
 ## Contact
 

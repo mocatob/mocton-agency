@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Mocton mark</title>
+  <desc id="desc">A futuristic letter M inside an open O ring, with a lime dot.</desc>
+  <rect width="1024" height="1024" fill="#070B12"/>
+  <!-- Open O ring: gap on the right where the lime dot sits -->
+  <path d="M 696.6 320.6 A 212 212 0 1 0 657.5 541.8" fill="none" stroke="#F4F1EA" stroke-width="52"/>
+  <!-- M -->
+  <path d="M 405 555 L 405 330 L 500 458 L 595 330 L 595 555" fill="none" stroke="#F4F1EA" stroke-width="52" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Lime dots -->
+  <circle cx="500" cy="452" r="20" fill="#C6F135"/>
+  <circle cx="748" cy="458" r="34" fill="#C6F135"/>
+</svg>

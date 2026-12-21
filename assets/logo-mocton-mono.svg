@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title">
+  <title id="title">Mocton mark, monochrome</title>
+  <!-- Transparent background, single-color mark for stamps, print, and filings. Recolor via currentColor in inline use. -->
+  <g fill="none" stroke="#F4F1EA" stroke-width="52">
+    <path d="M 696.6 320.6 A 212 212 0 1 0 657.5 541.8"/>
+    <path d="M 405 555 L 405 330 L 500 458 L 595 330 L 595 555" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <circle cx="500" cy="452" r="20" fill="#F4F1EA"/>
+  <circle cx="748" cy="458" r="34" fill="#F4F1EA"/>
+</svg>

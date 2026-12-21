@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mocatob.github.io/mocton-agency/sitemap.xml

@@ -50,3 +50,11 @@ No build step, no dependencies.
 - X: https://x.com/mtobkkp
 
 © 2026 Mocton Agency.
+
+## License
+
+The code in this repository is licensed under the [MIT License](LICENSE).
+
+The Mocton name, logo, and brand assets (including the files in `assets/`)
+are not covered by the MIT License and remain the property of Mocton.
+Please do not use them to imply endorsement or affiliation.

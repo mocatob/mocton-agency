@@ -14,7 +14,7 @@ with a large **lime dot** sitting in the ring's gap on the right and a
 small lime dot at the center of the M. It sits on a dark background.
 
 - The open ring is the "O" of Mocton, left open where the dot breaks
-  through — the work shipping out of the system.
+  through, the work shipping out of the system.
 - The M is bold, geometric, and symmetrical.
 - The lime dot is the single accent. One accent, used with restraint.
 
@@ -76,7 +76,7 @@ the default reading combination.
 Do:
 
 - use the dark logo on dark backgrounds, as designed;
-- keep the lime dot large and visible — it is part of the mark;
+- keep the lime dot large and visible, it is part of the mark;
 - link the logo to the official site when used with permission.
 
 Do not:

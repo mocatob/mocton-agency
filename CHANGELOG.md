@@ -3,7 +3,7 @@
 All notable changes to the Mocton Agency website are recorded here.
 Dates are in Asia/Jakarta time.
 
-## 2026-12-22 — Professional foundation (Paket A)
+## 2026-12-22, Professional foundation (Paket A)
 
 - Mobile navigation menu with keyboard and screen-reader support.
 - Full footer with legal, support, store, and social links.
@@ -19,28 +19,28 @@ Dates are in Asia/Jakarta time.
 - Repository docs: SECURITY.md, SUPPORT.md, CONTRIBUTING.md, and this
   changelog.
 
-## 2026-12-22 — Motion premium layer
+## 2026-12-22, Motion premium layer
 
 - Scroll progress bar, reveal-on-scroll sections, hover lift on cards,
   animated nav underlines, floating hero logo. All motion respects
   `prefers-reduced-motion`.
 
-## 2026-12-22 — Showcase slider, 20 slides
+## 2026-12-22, Showcase slider, 20 slides
 
 - Auto-playing showcase below the hero covering every Mocton build and
   product, with progress bar, dots, arrows, swipe, and hover pause.
 
-## 2026-12-22 — Live demos
+## 2026-12-22, Live demos
 
 - PageChange Radar, Agent Shield scanner, and WhatsApp Booking demos
   running locally in the browser, linked from the Portfolio section.
 
-## 2026-12-22 — Legal documents
+## 2026-12-22, Legal documents
 
 - Terms of Use, Privacy Policy, Refund Policy, Brand Usage, and MIT
   License note added under `docs/`.
 
-## 2026-12-22 — Launch
+## 2026-12-22, Launch
 
 - Mocton Agency website published on GitHub Pages with the final
   M-in-O lime-dot brand, product catalog, official store links, and

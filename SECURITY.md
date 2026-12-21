@@ -39,7 +39,7 @@ In scope:
 
 Out of scope:
 
-- third-party platforms (Gumroad, Whop, Agensi, GitHub) — report those
+- third-party platforms (Gumroad, Whop, Agensi, GitHub), report those
   to the platform directly;
 - social engineering, spam, or denial-of-service testing;
 - issues that require physical access or a compromised device.

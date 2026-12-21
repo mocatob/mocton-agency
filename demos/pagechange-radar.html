@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>PageChange Radar Demo — Mocton Agency</title>
+<title>PageChange Radar Demo, Mocton Agency</title>
 <link rel="icon" href="../assets/icon-mocton.png">
 <style>
 :root{--ink:#070b12;--panel:#0b1220;--panel2:#0e1729;--line:#1c2a44;--bone:#f4f1ea;--muted:#9fb0c7;--lime:#c6f135;--red:#ff6b6b;--amber:#ffb454}
@@ -17,7 +17,7 @@ button.ghost{background:transparent;color:var(--bone);border:1px solid var(--lin
 </style></head><body><div class="wrap">
 <header><a class="brand" href="../index.html"><img src="../assets/icon-mocton.png" alt="Mocton logo">MOCTON AGENCY</a><a href="../index.html#portfolio">← Portfolio</a></header>
 <h1>PageChange Radar <span style="color:var(--lime)">demo</span></h1>
-<p class="lead">Paste two snapshots of a competitor page. The radar diffs them line by line, extracts price moves, and scores how much the change matters. Everything runs locally in your browser — nothing is uploaded.</p>
+<p class="lead">Paste two snapshots of a competitor page. The radar diffs them line by line, extracts price moves, and scores how much the change matters. Everything runs locally in your browser, nothing is uploaded.</p>
 <div class="grid">
 <div class="card"><label for="before">Before snapshot</label><textarea id="before">Acme Widget Pro
 Price: $49
@@ -47,7 +47,7 @@ function analyze(before,after){
   const urgency=/only \d+ left|out of stock|sold out|limited|ends soon|last chance/i.test(after)&&!/only \d+ left|out of stock|sold out/i.test(before);
   let score=added.length*8+removed.length*8+priceMoves.length*30+(urgency?20:0);
   score=Math.min(100,score);
-  const level=score>=60?'High — act now':score>=30?'Medium — review today':score>0?'Low — log it':'No change detected';
+  const level=score>=60?'High, act now':score>=30?'Medium, review today':score>0?'Low, log it':'No change detected';
   return{added,removed,priceMoves,urgency,score,level};
 }
 function esc(s){return s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}

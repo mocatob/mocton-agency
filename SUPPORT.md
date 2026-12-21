@@ -10,7 +10,7 @@ a human, in the same thread you started.
 - Website: https://mocatob.github.io/mocton-agency/
 
 We reply as fast as we honestly can. There is no 24/7 support desk and
-no guaranteed response time — if something is urgent, say so in the
+no guaranteed response time, if something is urgent, say so in the
 subject line.
 
 ## Before you write
@@ -21,7 +21,7 @@ subject line.
   reference (never your full card details).
 - **Product questions**: tell us the product name, where you bought it,
   and the step where you got stuck. Screenshots help.
-- **Custom work**: send a short brief — the problem, your timeline, and
+- **Custom work**: send a short brief, the problem, your timeline, and
   what a good result looks like.
 - **Security issues**: see [SECURITY.md](SECURITY.md) and use a subject
   line starting with `[Security]`.

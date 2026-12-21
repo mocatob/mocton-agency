@@ -3,7 +3,7 @@
 ![Mocton Agency cover](assets/cover-mocton.png)
 
 **Mocton Agency** is an independent digital studio building ready-to-run
-AI workflows and digital products — not raw prompts.
+AI workflows and digital products, not raw prompts.
 
 Live site: **https://mocatob.github.io/mocton-agency/**
 
@@ -16,16 +16,16 @@ About sections, and links to the official stores.
 
 One package per problem, validated and test-run before listing:
 
-- **Security** — Mocton Bug Hunter, Mocton Thirteen Vault,
+- **Security**, Mocton Bug Hunter, Mocton Thirteen Vault,
   Report That Gets Paid, Mocton SignGuard (open build)
-- **Agents** — Mocton Agent Shield Audit, Mocton Agent Operator Kit,
+- **Agents**, Mocton Agent Shield Audit, Mocton Agent Operator Kit,
   Mocton Agent Autopilot OS
-- **Video & Design** — Mocton Video Creator, Mocton UI UX Design,
+- **Video & Design**, Mocton Video Creator, Mocton UI UX Design,
   Mocton Explainer Video, Mocton Shorts Autopilot Factory
-- **Growth** — Mocton PageChange Radar, GEO Visibility Kit,
+- **Growth**, Mocton PageChange Radar, GEO Visibility Kit,
   Mocton Opportunity Radar, Mocton SEO Content Factory,
   Mocton Lead Qualification Factory, Mocton WhatsApp Lead-to-Booking
-- **Automation & Code** — n8n Lead Machine,
+- **Automation & Code**, n8n Lead Machine,
   Mocton Code Review Test Gate, Mocton DevOps Deploy Gate
 
 Showcase slides are animated mockups of the workflow logic, and example
@@ -34,12 +34,12 @@ other stores may differ.
 
 ## Live demos
 
-Working mini-tools running locally in the browser — no signup, nothing
+Working mini-tools running locally in the browser, no signup, nothing
 uploaded:
 
-- **PageChange Radar** — `demos/pagechange-radar.html`
-- **Agent Shield scanner** — `demos/agent-shield.html`
-- **WhatsApp Booking** — `demos/whatsapp-booking.html`
+- **PageChange Radar**, `demos/pagechange-radar.html`
+- **Agent Shield scanner**, `demos/agent-shield.html`
+- **WhatsApp Booking**, `demos/whatsapp-booking.html`
 
 ## Official stores
 
@@ -52,11 +52,11 @@ uploaded:
 The Mocton mark is a futuristic **M inside an open O ring** with a lime
 dot, on a dark background. Vector masters:
 
-- `assets/logo-mocton.svg` — primary logo with wordmark
-- `assets/icon-mocton.svg` — mark only (favicon, avatar)
-- `assets/logo-mocton-mono.svg` — single-color mark, transparent
+- `assets/logo-mocton.svg`, primary logo with wordmark
+- `assets/icon-mocton.svg`, mark only (favicon, avatar)
+- `assets/logo-mocton-mono.svg`, single-color mark, transparent
 - `assets/logo-mocton.png` (1024×1024), `assets/icon-mocton.png`
-  (512×512), `assets/cover-mocton.png` (1600×900) — raster exports
+  (512×512), `assets/cover-mocton.png` (1600×900), raster exports
 
 Colors: Ink `#070B12`, Panel `#0B1220`, Bone `#F4F1EA`,
 Muted `#9FB0C7`, Lime `#C6F135`, Cobalt `#2654FF`.

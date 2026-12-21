@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mocton Agency — AI Workflows &amp; Digital Products</title>
+<title>Mocton Agency, AI Workflows &amp; Digital Products</title>
 <meta name="description" content="Mocton Agency builds ready-to-run AI workflows and digital products: bug bounty proof systems, agent operations, video, SEO, leads, and more.">
 <link rel="canonical" href="https://mocatob.github.io/mocton-agency/">
 <meta name="robots" content="index, follow">
@@ -16,14 +16,14 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Mocton Agency">
 <meta property="og:url" content="https://mocatob.github.io/mocton-agency/">
-<meta property="og:title" content="Mocton Agency — AI Workflows &amp; Digital Products">
+<meta property="og:title" content="Mocton Agency, AI Workflows &amp; Digital Products">
 <meta property="og:description" content="Ready-to-run AI workflows. Not raw prompts. Built, tested, and packaged to work.">
 <meta property="og:image" content="https://mocatob.github.io/mocton-agency/assets/cover-mocton.png">
 <meta property="og:image:width" content="1600">
 <meta property="og:image:height" content="900">
-<meta property="og:image:alt" content="Mocton Agency — a futuristic M inside an O with a lime dot">
+<meta property="og:image:alt" content="Mocton Agency, a futuristic M inside an O with a lime dot">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Mocton Agency — AI Workflows &amp; Digital Products">
+<meta name="twitter:title" content="Mocton Agency, AI Workflows &amp; Digital Products">
 <meta name="twitter:description" content="Ready-to-run AI workflows. Not raw prompts. Built, tested, and packaged to work.">
 <meta name="twitter:image" content="https://mocatob.github.io/mocton-agency/assets/cover-mocton.png">
 <script type="application/ld+json">
@@ -46,6 +46,7 @@
   html{scroll-behavior:smooth}
   body{background:var(--ink);color:var(--bone);font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
   a{color:inherit;text-decoration:none}
+  img{max-width:100%;height:auto}
   .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
   /* header */
   header{position:sticky;top:0;z-index:10;background:rgba(7,11,18,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
@@ -70,7 +71,7 @@
   h1 .lime{color:var(--lime)}
   .lead{color:var(--muted);font-size:18px;max-width:560px}
   .cta-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
-  .hero-logo{width:100%;height:auto;max-width:460px;justify-self:center;border-radius:28px;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.55)}
+  .hero-logo{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;max-width:460px;justify-self:center;border-radius:28px;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.55)}
   .hero-note{margin-top:22px;color:var(--muted);font-size:14px}
   .hero-note b{color:var(--bone)}
   /* hero auto slider */
@@ -83,7 +84,7 @@
   .slide .go{margin-top:auto;color:var(--lime);font-weight:800;font-size:15px}
   .slide .go:hover{text-decoration:underline}
   .slide-brand{align-items:center;text-align:center;justify-content:center;padding-bottom:64px}
-  .slide-brand img{width:78%;border-radius:22px;margin-bottom:6px;animation:floaty 5s ease-in-out infinite}
+  .slide-brand img{width:78%;height:auto;aspect-ratio:1/1;object-fit:contain;border-radius:22px;margin-bottom:6px;animation:floaty 5s ease-in-out infinite}
   @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
   /* animated work mockups (CSS video loop) */
   .mock{margin-top:20px;background:#060a12;border:1px solid var(--line);border-radius:16px;padding:16px;font-size:13.5px;position:relative;overflow:hidden}
@@ -174,7 +175,7 @@
   .agency ul{list-style:none;margin-top:18px;display:grid;gap:10px}
   .agency li{padding-left:26px;position:relative;color:var(--bone)}
   .agency li::before{content:"";position:absolute;left:0;top:9px;width:12px;height:12px;border-radius:50%;background:var(--lime)}
-  .agency img{width:100%;border-radius:20px;border:1px solid var(--line)}
+  .agency img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;align-self:center;border-radius:20px;border:1px solid var(--line)}
   /* faq */
   .faq{display:grid;gap:14px;max-width:820px}
   details{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 24px}
@@ -188,7 +189,7 @@
     .grid,.steps,.stores{grid-template-columns:1fr 1fr}
     nav.links{display:none}
   }
-  @media(max-width:560px){.grid,.steps,.stores{grid-template-columns:1fr}.agency{padding:30px}}
+  @media(max-width:560px){.grid,.steps,.stores{grid-template-columns:1fr}.agency{padding:30px}.hero{padding:48px 0 40px}.hero-logo{max-width:min(100%,360px);margin:0 auto}.agency img{aspect-ratio:16/9}}
   /* motion premium layer (original, design-reference-motion-library) */
   ::selection{background:var(--lime);color:#101604}
   :focus-visible{outline:2px solid var(--lime);outline-offset:3px;border-radius:6px}
@@ -299,7 +300,7 @@
         </div>
         <p class="hero-note">Every product is <b>validated and test-run before listing</b>, with worked examples inside the package.</p>
       </div>
-      <img class="hero-logo" src="assets/logo-mocton.svg" width="1024" height="1024" alt="Mocton Agency logo — a futuristic M inside an O with a lime dot">
+      <img class="hero-logo" src="assets/logo-mocton.svg" width="1024" height="1024" alt="Mocton Agency logo, a futuristic M inside an O with a lime dot">
     </div>
   </div>
 
@@ -308,7 +309,7 @@
       <div class="sec-head">
         <p class="eyebrow">Showcase</p>
         <h2>Our builds, in motion</h2>
-        <p>Auto-playing demo slides of every Mocton build and product — security, agents, video, SEO, automation, and growth. Hover to pause, tap a dot to jump.</p>
+        <p>Auto-playing demo slides of every Mocton build and product, security, agents, video, SEO, automation, and growth. Hover to pause, tap a dot to jump.</p>
       </div>
       <div class="hero-slider showcase-slider" id="heroSlider" aria-label="Mocton builds showcase">
         <div class="progress" id="slideProgress"></div>
@@ -343,7 +344,7 @@
         <article class="slide">
           <p class="kicker">Build · Agents</p>
           <h3>Agent Shield Audit</h3>
-          <p>Scan an agent prompt or tool config for injection holes, leaked secrets, and over-broad tool access — scored in seconds.</p>
+          <p>Scan an agent prompt or tool config for injection holes, leaked secrets, and over-broad tool access, scored in seconds.</p>
           <div class="mock"><div class="scanline"></div>
             <div class="bar"><i></i><i></i><i></i></div>
             <div class="row"><span>Prompt injection surface</span><span class="pill warn">3 FINDINGS</span></div>
@@ -362,7 +363,7 @@
             <div class="bar"><i></i><i></i><i></i></div>
             <div class="chat">
               <div class="bubble">Hi! Can I book a haircut tomorrow?</div>
-              <div class="bubble me">Of course — 10:00 or 13:30 works. Which one?</div>
+              <div class="bubble me">Of course, 10:00 or 13:30 works. Which one?</div>
               <div class="bubble booked">✓ Booked · Code BK-7F3A · Reminder set</div>
             </div>
           </div>
@@ -514,7 +515,7 @@
       <div class="sec-head">
         <p class="eyebrow">Catalog</p>
         <h2>Workflow packages</h2>
-        <p>One package per problem. Each bundle ships as a ready-to-run workflow with templates, examples, and quality gates — never a loose pile of prompts. Prices shown are Gumroad prices; other stores may differ.</p>
+        <p>One package per problem. Each bundle ships as a ready-to-run workflow with templates, examples, and quality gates, never a loose pile of prompts. Prices shown are Gumroad prices; other stores may differ.</p>
       </div>
       <div class="catalog-tools" role="group" aria-label="Filter products">
         <button class="filter-btn on" data-filter="all">All 20</button>
@@ -542,7 +543,7 @@
         <article class="card" data-cat="agents">
           <span class="tag">Agents</span>
           <h3>Mocton Agent Shield Audit</h3>
-          <p>Audit AI agent setups for prompt injection, unsafe tool access, and credential leakage — with a repeatable checklist and scoring.</p>
+          <p>Audit AI agent setups for prompt injection, unsafe tool access, and credential leakage, with a repeatable checklist and scoring.</p>
           <div class="price-row"><span class="price">$49</span><a class="buy" href="https://mocatobaco.gumroad.com/l/mocton-agent-shield-audit" target="_blank" rel="noopener">Get it →</a></div>
         </article>
         <article class="card" data-cat="agents">
@@ -609,7 +610,7 @@
         <article class="card" data-cat="growth">
           <span class="tag">Growth</span>
           <h3>Mocton Opportunity Radar</h3>
-          <p>Score market opportunities offline with a tested rubric — demand, competition, and build effort — before you commit.</p>
+          <p>Score market opportunities offline with a tested rubric, demand, competition, and build effort, before you commit.</p>
           <div class="price-row"><span class="price">$39</span><a class="buy" href="https://mocatobaco.gumroad.com/l/mocton-opportunity-radar" target="_blank" rel="noopener">Get it →</a></div>
         </article>
         <article class="card" data-cat="video-design">
@@ -627,7 +628,7 @@
         <article class="card" data-cat="automation-code">
           <span class="tag">Code</span>
           <h3>Mocton Code Review Test Gate</h3>
-          <p>Review code with test gates, risk checks, and proof requirements before merge — done means verified.</p>
+          <p>Review code with test gates, risk checks, and proof requirements before merge, done means verified.</p>
           <div class="price-row"><span class="price">$49</span><a class="buy" href="https://mocatobaco.gumroad.com/l/mocton-code-review-test-gate" target="_blank" rel="noopener">Get it →</a></div>
         </article>
         <article class="card" data-cat="growth">
@@ -658,7 +659,7 @@
       <div class="sec-head">
         <p class="eyebrow">Portfolio</p>
         <h2>Live demos, running in your browser</h2>
-        <p>Working mini-tools from our product line. Each demo runs locally on this page — no signup, nothing uploaded — so you can test the logic before you buy the full workflow.</p>
+        <p>Working mini-tools from our product line. Each demo runs locally on this page, no signup, nothing uploaded, so you can test the logic before you buy the full workflow.</p>
       </div>
       <div class="grid">
         <article class="card">
@@ -693,7 +694,7 @@
         <div class="step">
           <div class="num">01</div>
           <h3>Pick a problem</h3>
-          <p>Each package targets one concrete job — a bounty report, a booking flow, a monitored page — with a defined output.</p>
+          <p>Each package targets one concrete job, a bounty report, a booking flow, a monitored page, with a defined output.</p>
         </div>
         <div class="step">
           <div class="num">02</div>
@@ -715,7 +716,7 @@
         <div>
           <p class="eyebrow">The Agency</p>
           <h2>Mocton Agency</h2>
-          <p>Mocton is an independent digital studio. We build AI workflow products, security research tooling, and automation systems — and we test everything we sell before it goes live.</p>
+          <p>Mocton is an independent digital studio. We build AI workflow products, security research tooling, and automation systems, and we test everything we sell before it goes live.</p>
           <ul>
             <li>AI workflow design and packaging</li>
             <li>Security research and proof-driven reporting</li>
@@ -750,7 +751,7 @@
         <article class="card">
           <span class="tag">Agents</span>
           <h3>Agent automation &amp; guardrails</h3>
-          <p>Agent operations with budgets, retries, handoffs, and evidence rules — so long runs finish verified, not stalled.</p>
+          <p>Agent operations with budgets, retries, handoffs, and evidence rules, so long runs finish verified, not stalled.</p>
           <span class="honest">Deliverable: running system + operator guide</span>
         </article>
         <article class="card">
@@ -781,7 +782,7 @@
       <div class="process">
         <div class="step"><div class="num">01</div><h3>Brief</h3><p>Email the problem, your timeline, and what a good result looks like. No passwords or keys, ever.</p></div>
         <div class="step"><div class="num">02</div><h3>Proposal</h3><p>You get scope, deliverables, and a fixed next step before any build starts.</p></div>
-        <div class="step"><div class="num">03</div><h3>Build &amp; test</h3><p>We build it, test-run it, and show the evidence — screenshots, outputs, and checks.</p></div>
+        <div class="step"><div class="num">03</div><h3>Build &amp; test</h3><p>We build it, test-run it, and show the evidence, screenshots, outputs, and checks.</p></div>
         <div class="step"><div class="num">04</div><h3>Handover</h3><p>Files, docs, and a short guide so you can run and maintain it yourself.</p></div>
       </div>
       <div class="cta-row">

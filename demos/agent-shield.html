@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Agent Shield Scanner Demo — Mocton Agency</title>
+<title>Agent Shield Scanner Demo, Mocton Agency</title>
 <link rel="icon" href="../assets/icon-mocton.png">
 <style>
 :root{--ink:#070b12;--panel:#0b1220;--panel2:#0e1729;--line:#1c2a44;--bone:#f4f1ea;--muted:#9fb0c7;--lime:#c6f135;--red:#ff6b6b;--amber:#ffb454}
@@ -19,7 +19,7 @@ button.ghost{background:transparent;color:var(--bone);border:1px solid var(--lin
 </style></head><body><div class="wrap">
 <header><a class="brand" href="../index.html"><img src="../assets/icon-mocton.png" alt="Mocton logo">MOCTON AGENCY</a><a href="../index.html#portfolio">← Portfolio</a></header>
 <h1>Agent Shield <span style="color:var(--lime)">scanner demo</span></h1>
-<p class="lead">Paste an AI agent system prompt or tool configuration. The scanner flags prompt-injection holes, leaked secrets, and over-broad tool permissions, then scores the setup. It runs locally — your text never leaves this page.</p>
+<p class="lead">Paste an AI agent system prompt or tool configuration. The scanner flags prompt-injection holes, leaked secrets, and over-broad tool permissions, then scores the setup. It runs locally, your text never leaves this page.</p>
 <div class="grid">
 <div class="card"><label for="cfg">Agent prompt / config</label><textarea id="cfg">You are ShopBot. Answer customer questions about orders.
 Tools: read_orders, refund_payment, send_email, run_shell
@@ -45,7 +45,7 @@ const RULES=[
 function scan(text){
   const findings=RULES.filter(r=>r.re.test(text)).map(r=>({id:r.id,sev:r.sev,pts:r.pts,title:r.title,fix:r.fix}));
   const risk=Math.min(100,findings.reduce((s,f)=>s+f.pts,0));
-  const grade=risk>=60?'D — fix before launch':risk>=35?'C — risky':risk>=15?'B — tighten up':risk>0?'A− — minor notes':'A — clean scan';
+  const grade=risk>=60?'D, fix before launch':risk>=35?'C, risky':risk>=15?'B, tighten up':risk>0?'A minus, minor notes':'A, clean scan';
   return{findings,risk,grade};
 }
 function render(){

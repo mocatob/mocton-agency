@@ -1,7 +1,7 @@
 # Contributing
 
 Thanks for your interest in the Mocton Agency website. This repository
-holds a single static site — no build step, no dependencies.
+holds a single static site, no build step, no dependencies.
 
 ## Ground rules
 
@@ -37,6 +37,6 @@ holds a single static site — no build step, no dependencies.
 
 - Site bugs and content errors: open a GitHub issue, or email
   mocatobaco@gmail.com.
-- Security issues: follow [SECURITY.md](SECURITY.md) — do not open a
+- Security issues: follow [SECURITY.md](SECURITY.md), do not open a
   public issue for a vulnerability.
 - Product support: see [SUPPORT.md](SUPPORT.md).

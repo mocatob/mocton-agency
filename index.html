@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mocton Agency — AI Workflows &amp; Digital Products</title>
+<meta name="description" content="Mocton Agency builds ready-to-run AI workflows and digital products: bug bounty proof systems, agent operations, video, SEO, leads, and more.">
+<link rel="icon" type="image/png" href="assets/icon-mocton.png">
+<meta property="og:title" content="Mocton Agency — AI Workflows &amp; Digital Products">
+<meta property="og:description" content="Ready-to-run AI workflows. Not raw prompts. Built, tested, and packaged to work.">
+<meta property="og:image" content="assets/cover-mocton.png">
+<style>
+  :root{
+    --ink:#070b12; --panel:#0b1220; --panel2:#0e1729; --line:#1c2a44;
+    --bone:#f4f1ea; --muted:#9fb0c7; --lime:#c6f135; --cobalt:#2654ff;
+    --radius:18px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--ink);color:var(--bone);font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+  /* header */
+  header{position:sticky;top:0;z-index:10;background:rgba(7,11,18,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+  .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.14em}
+  .brand img{width:42px;height:42px;border-radius:10px}
+  .brand small{display:block;font-weight:600;letter-spacing:.32em;color:var(--lime);font-size:10px}
+  nav.links{display:flex;gap:28px;color:var(--muted);font-size:15px}
+  nav.links a:hover{color:var(--lime)}
+  .btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:700;font-size:15px;transition:transform .15s ease,background .15s ease}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-lime{background:var(--lime);color:#101604}
+  .btn-ghost{border:1px solid var(--line);color:var(--bone)}
+  .btn-ghost:hover{border-color:var(--lime);color:var(--lime)}
+  /* hero */
+  .hero{padding:84px 0 64px;background:
+    radial-gradient(720px 380px at 82% -60px,rgba(198,241,53,.14),transparent 60%),
+    radial-gradient(820px 460px at -10% 10%,rgba(38,84,255,.20),transparent 60%)}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+  .eyebrow{color:var(--lime);letter-spacing:.3em;font-size:12px;font-weight:700;text-transform:uppercase}
+  h1{font-size:clamp(38px,5.4vw,64px);line-height:1.08;margin:16px 0 18px;letter-spacing:-.01em}
+  h1 .lime{color:var(--lime)}
+  .lead{color:var(--muted);font-size:18px;max-width:560px}
+  .cta-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+  .hero-logo{width:100%;max-width:460px;justify-self:center;border-radius:28px;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.55)}
+  .hero-note{margin-top:22px;color:var(--muted);font-size:14px}
+  .hero-note b{color:var(--bone)}
+  /* sections */
+  section{padding:72px 0}
+  .sec-head{max-width:680px;margin-bottom:40px}
+  h2{font-size:clamp(28px,3.6vw,40px);line-height:1.15;margin:10px 0 12px}
+  .sec-head p{color:var(--muted)}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;gap:10px;transition:border-color .15s ease,transform .15s ease}
+  .card:hover{border-color:var(--lime);transform:translateY(-3px)}
+  .tag{align-self:flex-start;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--lime);border:1px solid rgba(198,241,53,.4);border-radius:999px;padding:4px 10px}
+  .card h3{font-size:20px;line-height:1.3}
+  .card p{color:var(--muted);font-size:15px;flex:1}
+  .price-row{display:flex;align-items:center;justify-content:space-between;margin-top:6px}
+  .price{font-size:22px;font-weight:800}
+  .price span{font-size:13px;color:var(--muted);font-weight:600}
+  .card a.buy{color:var(--lime);font-weight:700;font-size:15px}
+  .card a.buy:hover{text-decoration:underline}
+  /* how */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .step{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+  .step .num{font-size:40px;font-weight:800;color:transparent;-webkit-text-stroke:1.5px var(--lime);line-height:1}
+  .step h3{margin:14px 0 8px;font-size:19px}
+  .step p{color:var(--muted);font-size:15px}
+  /* stores */
+  .stores{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .store{border:1px solid var(--line);border-radius:var(--radius);padding:28px;background:var(--panel)}
+  .store h3{font-size:21px;margin-bottom:8px}
+  .store p{color:var(--muted);font-size:15px;margin-bottom:18px}
+  /* agency */
+  .agency{background:linear-gradient(135deg,rgba(38,84,255,.16),rgba(198,241,53,.08));border:1px solid var(--line);border-radius:28px;padding:48px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+  .agency p{color:var(--muted)}
+  .agency ul{list-style:none;margin-top:18px;display:grid;gap:10px}
+  .agency li{padding-left:26px;position:relative;color:var(--bone)}
+  .agency li::before{content:"";position:absolute;left:0;top:9px;width:12px;height:12px;border-radius:50%;background:var(--lime)}
+  .agency img{width:100%;border-radius:20px;border:1px solid var(--line)}
+  /* faq */
+  .faq{display:grid;gap:14px;max-width:820px}
+  details{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 24px}
+  summary{cursor:pointer;font-weight:700;font-size:16px}
+  details p{color:var(--muted);margin-top:10px;font-size:15px}
+  footer{border-top:1px solid var(--line);padding:44px 0;color:var(--muted);font-size:14px}
+  .foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+  .foot .brand{color:var(--bone)}
+  @media(max-width:900px){
+    .hero-grid,.agency{grid-template-columns:1fr}
+    .grid,.steps,.stores{grid-template-columns:1fr 1fr}
+    nav.links{display:none}
+  }
+  @media(max-width:560px){.grid,.steps,.stores{grid-template-columns:1fr}.agency{padding:30px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <img src="assets/icon-mocton.png" alt="Mocton logo">
+      <span>MOCTON<small>AGENCY</small></span>
+    </a>
+    <nav class="links">
+      <a href="#products">Products</a>
+      <a href="#how">How it works</a>
+      <a href="#agency">Agency</a>
+      <a href="#stores">Stores</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-lime" href="https://whop.com/mocton/" target="_blank" rel="noopener">Shop on Whop</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">AI Workflows · Digital Products</p>
+        <h1>Ready-to-run AI workflows, <span class="lime">not raw prompts.</span></h1>
+        <p class="lead">Mocton Agency packages complete, tested workflows for security research, agent operations, video, SEO, and lead generation. Download, run, and get structured output you can actually use.</p>
+        <div class="cta-row">
+          <a class="btn btn-lime" href="#products">Browse products</a>
+          <a class="btn btn-ghost" href="https://mocatobaco.gumroad.com/" target="_blank" rel="noopener">Gumroad store</a>
+        </div>
+        <p class="hero-note">Every product is <b>validated and test-run before listing</b>, with worked examples inside the package.</p>
+      </div>
+      <img class="hero-logo" src="assets/logo-mocton.png" alt="Mocton Agency logo — a futuristic M inside an O with a lime dot">
+    </div>
+  </div>
+
+  <section id="products">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Catalog</p>
+        <h2>Workflow packages</h2>
+        <p>One package per problem. Each bundle ships as a ready-to-run workflow with templates, examples, and quality gates — never a loose pile of prompts.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <span class="tag">Security</span>
+          <h3>Mocton Bug Hunter</h3>
+          <p>A complete bug bounty workflow: recon, hypothesis building, proof standards, duplicate checks, and report writing that triagers can verify.</p>
+          <div class="price-row"><span class="price">$250</span><a class="buy" href="https://mocatobaco.gumroad.com/l/mlqnuq" target="_blank" rel="noopener">Get it →</a></div>
+        </article>
+        <article class="card">
+          <span class="tag">Security</span>
+          <h3>Mocton Thirteen Vault</h3>
+          <p>A synthesized proof workflow distilled from thirteen classic security books: severity classes, sibling controls, and evidence-first reporting.</p>
+          <div class="price-row"><span class="price">$79</span><a class="buy" href="https://mocatobaco.gumroad.com/l/mocton-thirteen-vault" target="_blank" rel="noopener">Get it →</a></div>
+        </article>
+        <article class="card">
+          <span class="tag">Agents</span>
+          <h3>Mocton Agent Shield Audit</h3>
+          <p>Audit AI agent setups for prompt injection, unsafe tool access, and credential leakage — with a repeatable checklist and scoring.</p>
+          <div class="price-row"><span class="price">$49</span><a class="buy" href="https://mocatobaco.gumroad.com/l/mocton-agent-shield-audit" target="_blank" rel="noopener">Get it →</a></div>
+        </article>
+        <article class="card">
+          <span class="tag">Agents</span>
+          <h3>Mocton Agent Operator Kit</h3>
+          <p>Run AI agents like an operator: task scoring, evidence gates, and a hard rule against “done” without proof.</p>
+          <div class="price-row"><span class="price">$49</span><a class="buy" href="https://mocatobaco.gumroad.com/l/mocton-agent-operator-kit" target="_blank" rel="noopener">Get it →</a></div>
+        </article>
+        <article class="card">
+          <span class="tag">Agents</span>
+          <h3>Mocton Agent Autopilot OS</h3>
+          <p>An anti-stall operating system for long agent runs: budgets, retries, handoffs, and verified completion.</p>
+          <div class="price-row"><span class="price">$39</span><a class="buy" href="https://mocatobaco.gumroad.com/l/mocton-agent-autopilot-os" target="_blank" rel="noopener">Get it →</a></div>
+        </article>
+        <article class="card">
+          <span class="tag">Monitoring</span>
+          <h3>Mocton PageChange Radar</h3>
+          <p>Watch competitor pages and prices with scheduled checks and change alerts, powered by a structured monitoring workflow.</p>
+          <div class="price-row"><span class="price">$39</span><a class="buy" href="https://mocatobaco.gumroad.com/l/mocton-pagechange-radar" target="_blank" rel="noopener">Get it →</a></div>
+        </article>
+        <article class="card">
+          <span class="tag">Video</span>
+          <h3>Mocton Video Creator</h3>
+          <p>Plan, script, and produce voiced demo and explainer videos with subtitles, thumbnails, and an audio quality gate.</p>
+          <div class="price-row"><span class="price">$79</span><a class="buy" href="https://mocatobaco.gumroad.com/l/fryudk" target="_blank" rel="noopener">Get it →</a></div>
+        </article>
+        <article class="card">
+          <span class="tag">Design</span>
+          <h3>Mocton UI UX Design</h3>
+          <p>A design workflow for interfaces that do not look generated: layout systems, taste checks, and anti-slop review gates.</p>
+          <div class="price-row"><span class="price">$79</span><a class="buy" href="https://mocatobaco.gumroad.com/l/howoivp" target="_blank" rel="noopener">Get it →</a></div>
+        </article>
+        <article class="card">
+          <span class="tag">Growth</span>
+          <h3>Mocton WhatsApp Lead-to-Booking</h3>
+          <p>Turn WhatsApp chats into booked appointments: lead capture, reminders, and follow-up automation with tested flows.</p>
+          <div class="price-row"><span class="price">$29 <span>launch</span></span><a class="buy" href="https://mocatobaco.gumroad.com/l/mocton-whatsapp-booking" target="_blank" rel="noopener">Get it →</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">How it works</p>
+        <h2>Built like a product, not a prompt pack</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">01</div>
+          <h3>Pick a problem</h3>
+          <p>Each package targets one concrete job — a bounty report, a booking flow, a monitored page — with a defined output.</p>
+        </div>
+        <div class="step">
+          <div class="num">02</div>
+          <h3>Run the workflow</h3>
+          <p>Follow the bundled steps, templates, and scripts. Worked examples show exactly what a good result looks like.</p>
+        </div>
+        <div class="step">
+          <div class="num">03</div>
+          <h3>Pass the quality gate</h3>
+          <p>Every workflow ends with a verification checklist, so output is checked before you ship, send, or publish it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="agency">
+    <div class="wrap">
+      <div class="agency">
+        <div>
+          <p class="eyebrow">The Agency</p>
+          <h2>Mocton Agency</h2>
+          <p>Mocton is an independent digital studio. We build AI workflow products, security research tooling, and automation systems — and we test everything we sell before it goes live.</p>
+          <ul>
+            <li>AI workflow design and packaging</li>
+            <li>Security research and proof-driven reporting</li>
+            <li>Agent operations, monitoring, and automation</li>
+            <li>Video, design, and content systems</li>
+          </ul>
+          <div class="cta-row">
+            <a class="btn btn-lime" href="mailto:mocatobaco@gmail.com">Contact the agency</a>
+            <a class="btn btn-ghost" href="https://x.com/mtobkkp" target="_blank" rel="noopener">Follow on X</a>
+          </div>
+        </div>
+        <img src="assets/cover-mocton.png" alt="Mocton Agency cover artwork">
+      </div>
+    </div>
+  </section>
+
+  <section id="stores">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Where to buy</p>
+        <h2>Official stores</h2>
+        <p>Mocton products are sold through these storefronts. Prices may differ by platform.</p>
+      </div>
+      <div class="stores">
+        <div class="store">
+          <h3>Gumroad</h3>
+          <p>The full catalog with covers, demo videos, and instant download.</p>
+          <a class="btn btn-ghost" href="https://mocatobaco.gumroad.com/" target="_blank" rel="noopener">Open Gumroad</a>
+        </div>
+        <div class="store">
+          <h3>Whop</h3>
+          <p>The Mocton storefront on Whop, with product files and updates in one place.</p>
+          <a class="btn btn-ghost" href="https://whop.com/mocton/" target="_blank" rel="noopener">Open Whop</a>
+        </div>
+        <div class="store">
+          <h3>Agensi</h3>
+          <p>Skill-format editions of Mocton workflows on the Agensi marketplace.</p>
+          <a class="btn btn-ghost" href="https://www.agensi.io/skills/mocton-bug-hunter" target="_blank" rel="noopener">Open Agensi</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">FAQ</p>
+        <h2>Questions</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>What exactly do I get?</summary>
+          <p>A downloadable package with the complete workflow: step-by-step instructions, templates, scripts where relevant, worked examples, and a final quality checklist. It is designed to run, not just to read.</p>
+        </details>
+        <details>
+          <summary>Are these just prompts?</summary>
+          <p>No. Prompts may appear inside a workflow, but the value is the system around them: inputs, sequencing, verification gates, and example outputs.</p>
+        </details>
+        <details>
+          <summary>Which store should I buy from?</summary>
+          <p>Any of the official stores above. Gumroad carries the full catalog, Whop keeps files and updates together, and Agensi offers skill-format editions. Prices can differ by platform.</p>
+        </details>
+        <details>
+          <summary>Do you take custom work?</summary>
+          <p>Yes, for workflow design, agent automation, and security research tooling. Email <a href="mailto:mocatobaco@gmail.com" style="color:var(--lime)">mocatobaco@gmail.com</a> with your problem and timeline.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="#top">
+      <img src="assets/icon-mocton.png" alt="Mocton logo">
+      <span>MOCTON<small>AGENCY</small></span>
+    </a>
+    <p>© 2026 Mocton Agency. AI workflows &amp; digital products.</p>
+    <p><a href="https://whop.com/mocton/" target="_blank" rel="noopener">Whop</a> · <a href="https://mocatobaco.gumroad.com/" target="_blank" rel="noopener">Gumroad</a> · <a href="https://x.com/mtobkkp" target="_blank" rel="noopener">X</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

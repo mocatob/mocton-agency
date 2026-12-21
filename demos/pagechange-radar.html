@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PageChange Radar Demo — Mocton Agency</title>
+<link rel="icon" href="../assets/icon-mocton.png">
+<style>
+:root{--ink:#070b12;--panel:#0b1220;--panel2:#0e1729;--line:#1c2a44;--bone:#f4f1ea;--muted:#9fb0c7;--lime:#c6f135;--red:#ff6b6b;--amber:#ffb454}
+*{box-sizing:border-box}body{margin:0;background:var(--ink);color:var(--bone);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
+.wrap{max-width:1080px;margin:auto;padding:28px 22px 64px}header{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.14em;color:var(--bone);text-decoration:none}.brand img{width:38px;height:38px;border-radius:9px}
+a{color:var(--lime)}h1{font-size:clamp(30px,5vw,48px);line-height:1.1;margin:36px 0 10px}.lead{color:var(--muted);max-width:720px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}.card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:22px}
+label{font-weight:700;font-size:14px}textarea{width:100%;min-height:190px;margin-top:10px;background:#060a11;color:var(--bone);border:1px solid var(--line);border-radius:12px;padding:14px;font:14px/1.5 ui-monospace,monospace}
+button{background:var(--lime);color:#101604;border:0;border-radius:999px;padding:13px 24px;font-weight:800;cursor:pointer;margin-top:20px}
+button.ghost{background:transparent;color:var(--bone);border:1px solid var(--line);margin-left:8px}
+.score{font-size:54px;font-weight:900;color:var(--lime);line-height:1}.muted{color:var(--muted)}ul{padding-left:20px}.add{color:var(--lime)}.del{color:var(--red)}.warn{color:var(--amber)}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+</style></head><body><div class="wrap">
+<header><a class="brand" href="../index.html"><img src="../assets/icon-mocton.png" alt="Mocton logo">MOCTON AGENCY</a><a href="../index.html#portfolio">← Portfolio</a></header>
+<h1>PageChange Radar <span style="color:var(--lime)">demo</span></h1>
+<p class="lead">Paste two snapshots of a competitor page. The radar diffs them line by line, extracts price moves, and scores how much the change matters. Everything runs locally in your browser — nothing is uploaded.</p>
+<div class="grid">
+<div class="card"><label for="before">Before snapshot</label><textarea id="before">Acme Widget Pro
+Price: $49
+In stock
+Free shipping over $75
+30-day returns</textarea></div>
+<div class="card"><label for="after">After snapshot</label><textarea id="after">Acme Widget Pro
+Price: $39
+Only 3 left in stock
+Free shipping over $50
+30-day returns
+New: bundle with carrying case</textarea></div>
+</div>
+<button id="run">Run radar</button><button class="ghost" id="swap">Swap snapshots</button>
+<div class="card" style="margin-top:22px" id="out" aria-live="polite"><p class="muted">Press “Run radar” to see the change report.</p></div>
+<p class="muted" style="margin-top:18px">Demo of the <a href="https://mocatobaco.gumroad.com/l/mocton-pagechange-radar" target="_blank" rel="noopener">Mocton PageChange Radar</a> workflow. The full package adds scheduled checks and alerts.</p>
+</div>
+<script>
+function lines(t){return t.split(/\r?\n/).map(s=>s.trim()).filter(Boolean)}
+function prices(t){return [...t.matchAll(/[$€£]\s?(\d+(?:[.,]\d+)?)/g)].map(m=>parseFloat(m[1].replace(',','.')))}
+function analyze(before,after){
+  const b=lines(before),a=lines(after);
+  const added=a.filter(x=>!b.includes(x)),removed=b.filter(x=>!a.includes(x));
+  const pb=prices(before),pa=prices(after);
+  const priceMoves=[];
+  for(let i=0;i<Math.min(pb.length,pa.length);i++){if(pb[i]!==pa[i])priceMoves.push({from:pb[i],to:pa[i],pct:((pa[i]-pb[i])/pb[i]*100)})}
+  const urgency=/only \d+ left|out of stock|sold out|limited|ends soon|last chance/i.test(after)&&!/only \d+ left|out of stock|sold out/i.test(before);
+  let score=added.length*8+removed.length*8+priceMoves.length*30+(urgency?20:0);
+  score=Math.min(100,score);
+  const level=score>=60?'High — act now':score>=30?'Medium — review today':score>0?'Low — log it':'No change detected';
+  return{added,removed,priceMoves,urgency,score,level};
+}
+function esc(s){return s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function render(){
+  const r=analyze(document.getElementById('before').value,document.getElementById('after').value);
+  let h='<div class="score">'+r.score+'/100</div><p><strong>'+r.level+'</strong></p>';
+  if(r.priceMoves.length)h+='<h3>Price moves</h3><ul>'+r.priceMoves.map(p=>'<li class="warn">$'+p.from+' → $'+p.to+' ('+(p.pct>0?'+':'')+p.pct.toFixed(1)+'%)</li>').join('')+'</ul>';
+  if(r.urgency)h+='<p class="warn">⚠ New urgency / stock signal detected.</p>';
+  if(r.added.length)h+='<h3>Added lines</h3><ul>'+r.added.map(x=>'<li class="add">+ '+esc(x)+'</li>').join('')+'</ul>';
+  if(r.removed.length)h+='<h3>Removed lines</h3><ul>'+r.removed.map(x=>'<li class="del">− '+esc(x)+'</li>').join('')+'</ul>';
+  if(!r.added.length&&!r.removed.length)h+='<p class="muted">Snapshots are identical. No alert would be sent.</p>';
+  document.getElementById('out').innerHTML=h;
+}
+document.getElementById('run').onclick=render;
+document.getElementById('swap').onclick=()=>{const b=document.getElementById('before'),a=document.getElementById('after');[b.value,a.value]=[a.value,b.value];render()};
+render();
+if(typeof module!=='undefined')module.exports={analyze};
+</script></body></html>

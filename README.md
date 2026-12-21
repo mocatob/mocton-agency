@@ -16,6 +16,16 @@ Workflow packages for one concrete problem each, validated and test-run before l
 - **Video & Design** — Mocton Video Creator, Mocton UI UX Design
 - **Growth** — Mocton WhatsApp Lead-to-Booking Autopilot, and more
 
+## Live demos
+
+Working mini-tools from the product line, running locally in the browser:
+
+- **PageChange Radar demo** — `demos/pagechange-radar.html` — diff page snapshots, extract price moves, score the change
+- **Agent Shield scanner demo** — `demos/agent-shield.html` — risk-score an agent prompt/config for injection holes, secrets, and over-broad tools
+- **WhatsApp Booking demo** — `demos/whatsapp-booking.html` — slot availability, booking codes, and a ready-to-send WhatsApp draft
+
+Live site: https://mocatob.github.io/mocton-agency/
+
 ## Official stores
 
 - Gumroad: https://mocatobaco.gumroad.com/

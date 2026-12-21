@@ -103,6 +103,17 @@
   .showcase-slider .slide .mock{grid-column:2;grid-row:1/5;margin-top:0;align-self:center}
   .showcase-slider .slide .go{grid-column:1;margin-top:18px}
   @media(max-width:760px){.showcase-slider{aspect-ratio:auto;height:600px}.showcase-slider .slide{grid-template-columns:1fr;padding:28px 24px 70px}.showcase-slider .slide .mock{grid-column:1;grid-row:auto;margin-top:18px}}
+
+  .code{font-family:ui-monospace,Consolas,monospace;font-size:12.5px;line-height:1.9;color:#b9cdf5}
+  .code b{color:var(--lime);font-weight:700}
+  .tick{color:var(--lime);font-weight:900;animation:pop 2.6s ease-in-out infinite}
+  .phone{max-width:230px;margin:4px auto 0;border:2px solid var(--line);border-radius:26px;padding:14px;background:#08101e}
+  .timeline{display:flex;align-items:center;gap:0;margin:22px 4px 8px}
+  .timeline i{flex:1;height:3px;background:linear-gradient(90deg,var(--cobalt),var(--lime));position:relative}
+  .timeline b{width:18px;height:18px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 6px rgba(198,241,53,.15);animation:pulse 2s infinite}
+  .score{font-size:44px;font-weight:900;color:var(--lime);text-align:center;line-height:1.1}
+  .dots{max-width:62%;overflow-x:auto;padding-bottom:2px}
+  .dots button{flex:0 0 18px}
   /* sections */
   section{padding:72px 0}
   .sec-head{max-width:680px;margin-bottom:40px}
@@ -195,7 +206,7 @@
       <div class="sec-head">
         <p class="eyebrow">Showcase</p>
         <h2>Our builds, in motion</h2>
-        <p>Auto-playing demo slides of real Mocton work — security, monitoring, agent audits, and booking automation. Hover to pause, tap a dot to jump.</p>
+        <p>Auto-playing demo slides of every Mocton build and product — security, agents, video, SEO, automation, and growth. Hover to pause, tap a dot to jump.</p>
       </div>
       <div class="hero-slider showcase-slider" id="heroSlider" aria-label="Mocton builds showcase">
         <div class="progress" id="slideProgress"></div>
@@ -254,6 +265,135 @@
             </div>
           </div>
           <a class="go" href="demos/whatsapp-booking.html">Run the live demo →</a>
+        </article>
+
+
+        <article class="slide">
+          <p class="kicker">Product · Security</p>
+          <h3>Mocton Bug Hunter</h3>
+          <p>Recon to report: hypotheses, proof standards, duplicate checks, and evidence triagers can verify.</p>
+          <div class="mock"><div class="scanline"></div><div class="bar"><i></i><i></i><i></i></div><div class="row"><span>Cross-tenant access test</span><span class="pill ok">PROOF READY</span></div><div class="row"><span>Sibling control</span><span class="pill info">REFUSED ✓</span></div><div class="row"><span>Duplicate check</span><span class="pill ok">CLEAN</span></div></div>
+          <a class="go" href="https://mocatobaco.gumroad.com/l/mlqnuq" target="_blank" rel="noopener">Get it on Gumroad →</a>
+        </article>
+
+        <article class="slide">
+          <p class="kicker">Product · Security</p>
+          <h3>Mocton Thirteen Vault</h3>
+          <p>A proof workflow distilled from thirteen classic security books: severity, controls, evidence first.</p>
+          <div class="mock"><div class="bar"><i></i><i></i><i></i></div><div class="row"><span>Severity class</span><span class="pill warn">HIGH</span></div><div class="row"><span>Evidence bundle</span><span class="pill ok">ATTACHED</span></div><div class="row"><span>Report quality gate</span><span class="pill ok">PASS</span></div></div>
+          <a class="go" href="https://mocatobaco.gumroad.com/l/mocton-thirteen-vault" target="_blank" rel="noopener">Get it on Gumroad →</a>
+        </article>
+
+        <article class="slide">
+          <p class="kicker">Product · Agents</p>
+          <h3>Mocton Agent Operator Kit</h3>
+          <p>Run agents like an operator: task scoring and a hard rule against done without proof.</p>
+          <div class="mock"><div class="score">80<span style="font-size:18px;color:var(--muted)">/100 · B</span></div><div class="meter"><i></i></div><div class="bar"><i></i><i></i><i></i></div><div class="row"><span>Done without evidence</span><span class="pill warn">REJECTED</span></div><div class="row"><span>Verified completion</span><span class="pill ok">ACCEPTED</span></div></div>
+          <a class="go" href="https://mocatobaco.gumroad.com/l/mocton-agent-operator-kit" target="_blank" rel="noopener">Get it on Gumroad →</a>
+        </article>
+
+        <article class="slide">
+          <p class="kicker">Product · Agents</p>
+          <h3>Mocton Agent Autopilot OS</h3>
+          <p>Anti-stall system for long agent runs: budgets, retries, handoffs, verified finish.</p>
+          <div class="mock"><div class="timeline"><b></b><i></i><b></b><i></i><b></b><i></i><b></b></div><div class="bar"><i></i><i></i><i></i></div><div class="row"><span>Retry budget</span><span class="pill info">GUARDED</span></div><div class="row"><span>Handoff state</span><span class="pill ok">SAVED</span></div><div class="row"><span>Stall detector</span><span class="pill ok">WATCHING</span></div></div>
+          <a class="go" href="https://mocatobaco.gumroad.com/l/mocton-agent-autopilot-os" target="_blank" rel="noopener">Get it on Gumroad →</a>
+        </article>
+
+        <article class="slide">
+          <p class="kicker">Product · Video</p>
+          <h3>Mocton Video Creator</h3>
+          <p>Voiced demo videos with burned subtitles, thumbnails, and an audio quality gate.</p>
+          <div class="mock"><div class="phone"><div class="chart"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="row"><span>Voice + subtitles</span><span class="pill ok">QA PASS</span></div></div></div>
+          <a class="go" href="https://mocatobaco.gumroad.com/l/fryudk" target="_blank" rel="noopener">Get it on Gumroad →</a>
+        </article>
+
+        <article class="slide">
+          <p class="kicker">Product · Design</p>
+          <h3>Mocton UI UX Design</h3>
+          <p>Interfaces that do not look generated: layout systems and anti-slop taste gates.</p>
+          <div class="mock"><div class="bar"><i></i><i></i><i></i></div><div class="row"><span>Layout system</span><span class="pill ok">GRID ✓</span></div><div class="row"><span>Anti-slop review</span><span class="pill ok">PASS</span></div><div class="row"><span>Dark + light themes</span><span class="pill info">READY</span></div><div class="meter"><i></i></div></div>
+          <a class="go" href="https://mocatobaco.gumroad.com/l/howoivp" target="_blank" rel="noopener">Get it on Gumroad →</a>
+        </article>
+
+        <article class="slide">
+          <p class="kicker">Product · GEO</p>
+          <h3>GEO Visibility Kit</h3>
+          <p>Audit how AI answers mention your brand across ChatGPT, Gemini, and Perplexity.</p>
+          <div class="mock"><div class="score">34<span style="font-size:18px;color:var(--muted)">/100 example</span></div><div class="bar"><i></i><i></i><i></i></div><div class="row"><span>30 prompt checks</span><span class="pill info">SCORED</span></div><div class="row"><span>Visibility gaps</span><span class="pill warn">MAPPED</span></div></div>
+          <a class="go" href="https://mocatobaco.gumroad.com/l/taldtp" target="_blank" rel="noopener">Get it on Gumroad →</a>
+        </article>
+
+        <article class="slide">
+          <p class="kicker">Product · Security</p>
+          <h3>Report That Gets Paid</h3>
+          <p>Report templates with severity, sibling control, evidence, and duplicate checks built in.</p>
+          <div class="mock"><div class="bar"><i></i><i></i><i></i></div><div class="row"><span>Finding template</span><span class="pill info">10 CLASSES</span></div><div class="row"><span>Evidence first</span><span class="pill ok">REQUIRED</span></div><div class="row"><span>Triager-ready</span><span class="pill ok">✓</span></div></div>
+          <a class="go" href="https://mocatobaco.gumroad.com/l/lypzrbd" target="_blank" rel="noopener">Get it on Gumroad →</a>
+        </article>
+
+        <article class="slide">
+          <p class="kicker">Product · Automation</p>
+          <h3>n8n Lead Machine</h3>
+          <p>Lead enrichment, scoring, and follow-up workflows ready to import into n8n.</p>
+          <div class="mock"><div class="timeline"><b></b><i></i><b></b><i></i><b></b></div><div class="bar"><i></i><i></i><i></i></div><div class="row"><span>Enrichment flow</span><span class="pill info">13 NODES</span></div><div class="row"><span>Follow-up flow</span><span class="pill ok">11 NODES</span></div><div class="row"><span>Lead score</span><span class="pill warn">HOT</span></div></div>
+          <a class="go" href="https://mocatobaco.gumroad.com/l/ryfbd" target="_blank" rel="noopener">Get it on Gumroad →</a>
+        </article>
+
+        <article class="slide">
+          <p class="kicker">Product · Growth</p>
+          <h3>Mocton Opportunity Radar</h3>
+          <p>Score market opportunities offline with a tested rubric before you build.</p>
+          <div class="mock"><div class="score">74<span style="font-size:18px;color:var(--muted)">/100 example</span></div><div class="meter"><i></i></div><div class="bar"><i></i><i></i><i></i></div><div class="row"><span>Demand signal</span><span class="pill ok">STRONG</span></div><div class="row"><span>Build verdict</span><span class="pill ok">GO</span></div></div>
+          <a class="go" href="https://mocatobaco.gumroad.com/l/mocton-opportunity-radar" target="_blank" rel="noopener">Get it on Gumroad →</a>
+        </article>
+
+        <article class="slide">
+          <p class="kicker">Product · Video</p>
+          <h3>Mocton Explainer Video</h3>
+          <p>Prompt to MP4: script, voice, subtitles, and render in one workflow.</p>
+          <div class="mock"><div class="phone"><div class="bubble">Your idea, explained in 33 seconds.</div><div class="row"><span>Render</span><span class="pill ok">MP4 READY</span></div></div></div>
+          <a class="go" href="https://mocatobaco.gumroad.com/l/mocton-explainer-video" target="_blank" rel="noopener">Get it on Gumroad →</a>
+        </article>
+
+        <article class="slide">
+          <p class="kicker">Product · Video</p>
+          <h3>Mocton Shorts Autopilot Factory</h3>
+          <p>Short-form video packages: hooks, scripts, subtitles, thumbnails, QA gate.</p>
+          <div class="mock"><div class="phone"><div class="chart"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="row"><span>38s short package</span><span class="pill ok">QA PASS</span></div></div></div>
+          <a class="go" href="https://mocatobaco.gumroad.com/l/mocton-shorts-factory" target="_blank" rel="noopener">Get it on Gumroad →</a>
+        </article>
+
+        <article class="slide">
+          <p class="kicker">Product · Code</p>
+          <h3>Mocton Code Review Test Gate</h3>
+          <p>Review code with test gates, risk checks, and proof before merge.</p>
+          <div class="mock"><div class="code">review.diff <b>✓ checked</b><br>tests <b>✓ passing</b><br>risk notes <b>✓ attached</b></div><div class="bar"><i></i><i></i><i></i></div><div class="row"><span>Merge gate</span><span class="pill ok">OPEN</span></div></div>
+          <a class="go" href="https://mocatobaco.gumroad.com/l/mocton-code-review-test-gate" target="_blank" rel="noopener">Get it on Gumroad →</a>
+        </article>
+
+        <article class="slide">
+          <p class="kicker">Product · SEO</p>
+          <h3>Mocton SEO Content Factory</h3>
+          <p>Keyword to article system with structure, internal links, and quality checks.</p>
+          <div class="mock"><div class="bar"><i></i><i></i><i></i></div><div class="row"><span>Keyword cluster</span><span class="pill info">MAPPED</span></div><div class="row"><span>Article draft</span><span class="pill ok">STRUCTURED</span></div><div class="row"><span>Internal links</span><span class="pill ok">PLACED</span></div><div class="chart"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+          <a class="go" href="https://mocatobaco.gumroad.com/l/mocton-seo-content-factory" target="_blank" rel="noopener">Get it on Gumroad →</a>
+        </article>
+
+        <article class="slide">
+          <p class="kicker">Product · DevOps</p>
+          <h3>Mocton DevOps Deploy Gate</h3>
+          <p>Deploy checklists, rollback plans, and verification before production.</p>
+          <div class="mock"><div class="timeline"><b></b><i></i><b></b><i></i><b></b></div><div class="bar"><i></i><i></i><i></i></div><div class="row"><span>Pre-deploy checks</span><span class="pill ok">PASS</span></div><div class="row"><span>Rollback plan</span><span class="pill info">READY</span></div><div class="row"><span>Health verify</span><span class="pill ok">LIVE ✓</span></div></div>
+          <a class="go" href="https://mocatobaco.gumroad.com/l/mocton-devops-deploy-gate" target="_blank" rel="noopener">Get it on Gumroad →</a>
+        </article>
+
+        <article class="slide">
+          <p class="kicker">Product · Growth</p>
+          <h3>Mocton Lead Qualification Factory</h3>
+          <p>Qualify leads with scoring rules and follow-up paths that do not leak.</p>
+          <div class="mock"><div class="bar"><i></i><i></i><i></i></div><div class="row"><span>New lead</span><span class="pill ok">SCORED 92</span></div><div class="row"><span>Fit check</span><span class="pill ok">QUALIFIED</span></div><div class="row"><span>Follow-up</span><span class="pill info">QUEUED</span></div></div>
+          <a class="go" href="https://mocatobaco.gumroad.com/l/mocton-lead-qualification-factory" target="_blank" rel="noopener">Get it on Gumroad →</a>
         </article>
 
         <div class="slider-ui">

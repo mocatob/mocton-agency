@@ -43,7 +43,7 @@ uploaded:
 
 ## Official stores
 
-- Gumroad: https://mocatobaco.gumroad.com/
+- Gumroad: https://mocton.gumroad.com/
 - Whop: https://whop.com/mocton/
 - Agensi: https://www.agensi.io/skills/mocton-bug-hunter
 
@@ -102,7 +102,7 @@ No build step, no dependencies, no trackers.
 ## Contact
 
 - Email: mocatobaco@gmail.com
-- X: https://x.com/mtobkkp
+- X: https://x.com/moctonagency
 
 © 2026 Mocton Agency.
 

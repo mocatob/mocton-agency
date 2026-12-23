@@ -92,7 +92,7 @@ Do not:
 
 - Website: https://mocatob.github.io/mocton-agency/
 - GitHub: https://github.com/mocatob/mocton-agency
-- X: https://x.com/mtobkkp
-- Gumroad: https://mocatobaco.gumroad.com/
+- X: https://x.com/moctonagency
+- Gumroad: https://mocton.gumroad.com/
 - Whop: https://whop.com/mocton/
 - Email: mocatobaco@gmail.com

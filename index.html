@@ -242,6 +242,12 @@
   .foot-grid a:hover{color:var(--lime)}
   .foot-grid a.brand{display:flex}
   .foot-base{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:36px;padding-top:22px}
+  .donation{margin-top:34px;border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;gap:20px;align-items:center;flex-wrap:wrap;background:var(--panel)}
+  .donation img{width:84px;height:84px;object-fit:contain;border-radius:18px;flex:0 0 auto}
+  .donation h3{color:var(--bone);font-size:18px;margin-bottom:6px}
+  .donation p{color:var(--muted);margin-bottom:8px}
+  .donation code{color:var(--lime);font-size:14px;word-break:break-all}
+  @media(max-width:560px){.donation{align-items:flex-start}.donation img{width:72px;height:72px}}
   @media(max-width:900px){
     .menu-btn{display:grid;place-items:center}
     .about-grid{grid-template-columns:1fr}
@@ -910,6 +916,15 @@
         <a href="https://github.com/mocatob/mocton-agency/blob/main/SECURITY.md" target="_blank" rel="noopener">Security</a>
         <a href="https://github.com/mocatob/mocton-agency/blob/main/SUPPORT.md" target="_blank" rel="noopener">Support</a>
         <a href="https://github.com/mocatob/mocton-agency/blob/main/LICENSE" target="_blank" rel="noopener">MIT License (site code)</a>
+      </div>
+    </div>
+    <div class="donation">
+      <img src="assets/logo-mocton.svg" alt="Mocton Agency logo" width="1024" height="1024">
+      <div>
+        <h3>Support Mocton Agency</h3>
+        <p>Donations help keep the studio building and testing in public</p>
+        <p>EVM donation address</p>
+        <code>0x2600609dA4dB1e0780E4ff1ce28F0728A7306186</code>
       </div>
     </div>
     <div class="foot-base">

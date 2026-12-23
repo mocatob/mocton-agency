@@ -6,7 +6,7 @@ a human, in the same thread you started.
 ## Contact
 
 - Email: **mocatobaco@gmail.com**
-- X: https://x.com/mtobkkp
+- X: https://x.com/moctonagency
 - Website: https://mocatob.github.io/mocton-agency/
 
 We reply as fast as we honestly can. There is no 24/7 support desk and

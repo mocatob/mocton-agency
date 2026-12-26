@@ -101,7 +101,7 @@ No build step, no dependencies, no trackers.
 
 ## Contact
 
-- Email: mocatobaco@gmail.com
+- X: @moctonagency on X
 - X: https://x.com/moctonagency
 
 © 2026 Mocton Agency.

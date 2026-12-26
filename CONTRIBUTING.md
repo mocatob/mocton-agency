@@ -36,7 +36,7 @@ holds a single static site, no build step, no dependencies.
 ## Reporting problems
 
 - Site bugs and content errors: open a GitHub issue, or email
-  mocatobaco@gmail.com.
+  @moctonagency on X.
 - Security issues: follow [SECURITY.md](SECURITY.md), do not open a
   public issue for a vulnerability.
 - Product support: see [SUPPORT.md](SUPPORT.md).

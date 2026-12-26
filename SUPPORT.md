@@ -5,7 +5,7 @@ a human, in the same thread you started.
 
 ## Contact
 
-- Email: **mocatobaco@gmail.com**
+- X: **@moctonagency on X**
 - X: https://x.com/moctonagency
 - Website: https://mocatob.github.io/mocton-agency/
 

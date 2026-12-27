@@ -171,6 +171,28 @@
   .magnet-note{font-size:13px;text-align:center}
   @media(max-width:900px){.magnet-card{grid-template-columns:1fr}.magnet-logo{width:88px;height:88px}.magnet-actions{min-width:0}}
   @media(max-width:560px){.magnet-card{padding:26px 22px}.magnet-points span{font-size:13px}}
+
+  /* video showcase + compact catalog list (28 Dec 2026) */
+  .video-show{padding:36px;border:1px solid rgba(198,241,53,.5);border-radius:28px;background:linear-gradient(135deg,rgba(198,241,53,.12),rgba(38,84,255,.14)),var(--panel)}
+  .video-show video{width:100%;max-height:80vh;object-fit:contain;border-radius:22px;border:1px solid var(--line);background:#08101e;display:block;margin-top:24px}
+  .video-show h2{margin:6px 0 12px}
+  .video-show p{color:var(--muted);max-width:640px}
+  .video-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+  .video-note{font-size:13px;margin-top:14px}
+  @media(max-width:820px){.video-show{padding:26px 22px}.video-show video{max-height:none;aspect-ratio:9/16;object-fit:cover}}
+  #catalogGrid{display:block;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--panel)}
+  .cat-head{padding:22px 22px 4px}
+  .cat-head h3{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--lime)}
+  #catalogGrid .card{display:grid;grid-template-columns:1fr auto;column-gap:22px;row-gap:4px;padding:16px 22px;border:0;border-bottom:1px solid rgba(28,42,68,.7);border-radius:0;background:transparent}
+  #catalogGrid .card:last-child{border-bottom:0}
+  #catalogGrid .card:hover{transform:none;background:rgba(198,241,53,.045)}
+  #catalogGrid .card .tag{grid-column:1;justify-self:start}
+  #catalogGrid .card h3{grid-column:1;font-size:18px}
+  #catalogGrid .card p{grid-column:1;font-size:14.5px}
+  #catalogGrid .card .honest{grid-column:1}
+  #catalogGrid .card .price-row{grid-column:2;grid-row:1/5;flex-direction:column;align-items:flex-end;justify-content:center;gap:6px;margin-top:0;white-space:nowrap}
+  #catalogGrid .card .price{font-size:19px}
+  @media(max-width:560px){#catalogGrid .card{padding:14px 16px;column-gap:14px}.cat-head{padding:18px 16px 2px}#catalogGrid .card h3{font-size:16.5px}#catalogGrid .card p{font-size:14px}}
   /* how */
   .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
   .step{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
@@ -347,6 +369,36 @@
           <a class="btn btn-ghost" href="https://whop.com/mocton/mocton-bug-hunter-lite/" target="_blank" rel="noopener">Get it free on Whop</a>
           <a class="btn btn-ghost" href="https://moctonagency.itch.io/mocton-bug-hunter-lite" target="_blank" rel="noopener">Get it free on itch.io</a>
           <p class="magnet-note">Lite is free. The complete Bug Hunter workflow is $25.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="game-studio" style="padding-top:28px;padding-bottom:8px">
+    <div class="wrap">
+      <div class="video-show">
+        <div>
+          <p class="eyebrow">Watch the build</p>
+          <h2>One engine One playable demo</h2>
+          <p>See the Mocton Game Studio Agent file at work from the first prompt to a playable Coin Catch demo. One engine first. One core loop. Then assets, audio, and a playtest gate with proof.</p>
+          <div class="magnet-points" aria-label="Inside Game Studio">
+            <span>Engine picker</span>
+            <span>Playable first sprint</span>
+            <span>License gate</span>
+            <span>Playtest proof</span>
+          </div>
+        </div>
+        <video controls playsinline preload="metadata" poster="assets/game-studio-poster.jpg" aria-label="Mocton Game Studio Agent demo video">
+          <source src="assets/game-studio-demo.mp4" type="video/mp4">
+        </video>
+        <div>
+          <div class="video-actions">
+            <a class="btn btn-lime" href="assets/downloads/mocton-game-studio-lite.zip" download>Get Game Studio Lite free</a>
+            <a class="btn btn-ghost" href="https://mocton.gumroad.com/" target="_blank" rel="noopener">Get the complete edition $5</a>
+            <a class="btn btn-ghost" href="demos/coin-catch.html">Play Coin Catch</a>
+          </div>
+          <p class="video-note">Lite is free and starter sized. The complete Game Studio Agent workflow is $5.</p>
         </div>
       </div>
     </div>
@@ -555,19 +607,20 @@
       <div class="sec-head">
         <p class="eyebrow">Catalog</p>
         <h2>Workflow packages</h2>
-        <p>One package per problem. Each bundle ships as a ready to run workflow with templates, examples, and quality gates, never a loose pile of prompts. Workflow packages are $5. Bug Hunter is $25. Bug Hunter Lite and the learning roadmap are free. The ebook is $9.</p>
+        <p>One package per problem. Each bundle ships as a ready to run workflow with templates, examples, and quality gates, never a loose pile of prompts. Workflow packages are $5. Bug Hunter is $25. Bug Hunter Lite, Game Studio Lite, and the learning roadmap are free. The ebook is $9.</p>
       </div>
       <div class="catalog-tools" role="group" aria-label="Filter products">
-        <button class="filter-btn on" data-filter="all">All 25</button>
+        <button class="filter-btn on" data-filter="all">All 27</button>
         <button class="filter-btn" data-filter="security">Security</button>
         <button class="filter-btn" data-filter="agents">Agents</button>
         <button class="filter-btn" data-filter="video-design">Video &amp; Design</button>
         <button class="filter-btn" data-filter="growth">Growth</button>
         <button class="filter-btn" data-filter="automation-code">Automation &amp; Code</button>
         <input class="catalog-search" id="catalogSearch" type="search" placeholder="Search products…" aria-label="Search products">
-        <p class="catalog-count" id="catalogCount" aria-live="polite">Showing 25 of 25 builds and products</p>
+        <p class="catalog-count" id="catalogCount" aria-live="polite">Showing 27 of 27 builds and products</p>
       </div>
       <div class="grid" id="catalogGrid">
+        <div class="cat-head" data-cat-head="security"><h3>Security</h3></div>
         <article class="card" data-cat="security">
           <span class="tag">Security</span>
           <h3>Mocton Bug Hunter</h3>
@@ -586,12 +639,26 @@
           <p>Audit every skill before your agent runs it, with malware patterns, credential risks, and a clear removal plan.</p>
           <div class="price-row"><span class="price">$5</span><a class="buy" href="https://mocton.gumroad.com/l/mocton-skill-shield-audit" target="_blank" rel="noopener">Get it →</a></div>
         </article>
-        <article class="card" data-cat="automation-code">
-          <span class="tag">Paperwork</span>
-          <h3>Mocton Personal Paperwork Agent</h3>
-          <p>Sort personal documents, deadlines, amounts, and reply drafts before paperwork becomes urgent.</p>
-          <div class="price-row"><span class="price">$5</span><a class="buy" href="https://mocton.gumroad.com/l/dryhh" target="_blank" rel="noopener">Get it →</a></div>
+        <article class="card" data-cat="security">
+          <span class="tag">Security · Build</span>
+          <h3>Mocton SignGuard</h3>
+          <p>A guardian approval build for wallets: risky signatures are explained in plain language and need a second trusted wallet before anything moves.</p>
+          <span class="honest">Open build · demo logic, no real signing yet</span>
+          <div class="price-row"><span class="price">Open</span><a class="buy" href="https://github.com/mocatob/mocton-signguard" target="_blank" rel="noopener">View build →</a></div>
         </article>
+        <article class="card" data-cat="security">
+          <span class="tag">Security</span>
+          <h3>Report That Gets Paid</h3>
+          <p>Bug report templates with severity classes, sibling controls, evidence bundles, and duplicate checks built into every finding.</p>
+          <div class="price-row"><span class="price">$5</span><a class="buy" href="https://mocton.gumroad.com/l/lypzrbd" target="_blank" rel="noopener">Get it →</a></div>
+        </article>
+        <article class="card" data-cat="security">
+          <span class="tag">Ebook</span>
+          <h3>Duplicate Is Not Dead</h3>
+          <p>Original lessons from duplicate findings, with triage patterns and proof habits that keep good reports alive.</p>
+          <div class="price-row"><span class="price">$9</span><a class="buy" href="https://mocton.gumroad.com/l/duplicate-is-not-dead" target="_blank" rel="noopener">Get it →</a></div>
+        </article>
+        <div class="cat-head" data-cat-head="agents"><h3>Agents</h3></div>
         <article class="card" data-cat="agents">
           <span class="tag">Agents</span>
           <h3>Mocton Agent Cost and Token Budget Guard</h3>
@@ -616,12 +683,13 @@
           <p>An anti stall operating system for long agent runs: budgets, retries, handoffs, and verified completion.</p>
           <div class="price-row"><span class="price">$5</span><a class="buy" href="https://mocton.gumroad.com/l/mocton-agent-autopilot-os" target="_blank" rel="noopener">Get it →</a></div>
         </article>
-        <article class="card" data-cat="growth">
-          <span class="tag">Monitoring</span>
-          <h3>Mocton PageChange Radar</h3>
-          <p>Watch competitor pages and prices with scheduled checks and change alerts, powered by a structured monitoring workflow.</p>
-          <div class="price-row"><span class="price">$5</span><a class="buy" href="https://mocton.gumroad.com/l/mocton-pagechange-radar" target="_blank" rel="noopener">Get it →</a></div>
+        <article class="card" data-cat="agents">
+          <span class="tag">Free</span>
+          <h3>Mocton Learning Roadmap</h3>
+          <p>13 AI agent topics in a free learning roadmap, from foundations to portfolio and scale.</p>
+          <div class="price-row"><span class="price">Free</span><a class="buy" href="learn.html">Start free →</a></div>
         </article>
+        <div class="cat-head" data-cat-head="video-design"><h3>Video &amp; Design</h3></div>
         <article class="card" data-cat="video-design">
           <span class="tag">Video</span>
           <h3>Mocton Video Creator</h3>
@@ -633,43 +701,6 @@
           <h3>Mocton UI UX Design</h3>
           <p>A design workflow for interfaces that do not look generated: layout systems, taste checks, and anti slop review gates.</p>
           <div class="price-row"><span class="price">$5</span><a class="buy" href="https://mocton.gumroad.com/l/howoivp" target="_blank" rel="noopener">Get it →</a></div>
-        </article>
-        <article class="card" data-cat="growth">
-          <span class="tag">Growth</span>
-          <h3>Mocton WhatsApp Lead to Booking</h3>
-          <p>Turn WhatsApp chats into booked appointments: lead capture, reminders, and follow up automation with tested flows.</p>
-          <div class="price-row"><span class="price">$5</span><a class="buy" href="https://mocton.gumroad.com/l/mocton-whatsapp-booking" target="_blank" rel="noopener">Get it →</a></div>
-        </article>
-        <article class="card" data-cat="security">
-          <span class="tag">Security · Build</span>
-          <h3>Mocton SignGuard</h3>
-          <p>A guardian approval build for wallets: risky signatures are explained in plain language and need a second trusted wallet before anything moves.</p>
-          <span class="honest">Open build · demo logic, no real signing yet</span>
-          <div class="price-row"><span class="price">Open</span><a class="buy" href="https://github.com/mocatob/mocton-signguard" target="_blank" rel="noopener">View build →</a></div>
-        </article>
-        <article class="card" data-cat="growth">
-          <span class="tag">GEO</span>
-          <h3>GEO Visibility Kit</h3>
-          <p>Audit how AI answers mention your brand across ChatGPT, Gemini, and Perplexity with 30 scored prompt checks and a gap map.</p>
-          <div class="price-row"><span class="price">$5</span><a class="buy" href="https://mocton.gumroad.com/l/taldtp" target="_blank" rel="noopener">Get it →</a></div>
-        </article>
-        <article class="card" data-cat="security">
-          <span class="tag">Security</span>
-          <h3>Report That Gets Paid</h3>
-          <p>Bug report templates with severity classes, sibling controls, evidence bundles, and duplicate checks built into every finding.</p>
-          <div class="price-row"><span class="price">$5</span><a class="buy" href="https://mocton.gumroad.com/l/lypzrbd" target="_blank" rel="noopener">Get it →</a></div>
-        </article>
-        <article class="card" data-cat="automation-code">
-          <span class="tag">Automation</span>
-          <h3>n8n Lead Machine</h3>
-          <p>Lead enrichment, scoring, and follow up workflows ready to import into n8n, with node by node structure notes.</p>
-          <div class="price-row"><span class="price">$5</span><a class="buy" href="https://mocton.gumroad.com/l/ryfbd" target="_blank" rel="noopener">Get it →</a></div>
-        </article>
-        <article class="card" data-cat="growth">
-          <span class="tag">Growth</span>
-          <h3>Mocton Opportunity Radar</h3>
-          <p>Score market opportunities offline with a tested rubric, demand, competition, and build effort, before you commit.</p>
-          <div class="price-row"><span class="price">$5</span><a class="buy" href="https://mocton.gumroad.com/l/mocton-opportunity-radar" target="_blank" rel="noopener">Get it →</a></div>
         </article>
         <article class="card" data-cat="video-design">
           <span class="tag">Video</span>
@@ -683,11 +714,42 @@
           <p>Short form video packages: hooks, scripts, subtitles, thumbnails, and an audio visual QA gate before publish.</p>
           <div class="price-row"><span class="price">$5</span><a class="buy" href="https://mocton.gumroad.com/l/mocton-shorts-factory" target="_blank" rel="noopener">Get it →</a></div>
         </article>
-        <article class="card" data-cat="automation-code">
-          <span class="tag">Code</span>
-          <h3>Mocton Code Review Test Gate</h3>
-          <p>Review code with test gates, risk checks, and proof requirements before merge, done means verified.</p>
-          <div class="price-row"><span class="price">$5</span><a class="buy" href="https://mocton.gumroad.com/l/mocton-code-review-test-gate" target="_blank" rel="noopener">Get it →</a></div>
+        <article class="card" data-cat="video-design">
+          <span class="tag">Free starter kit</span>
+          <h3>Mocton Game Studio Lite</h3>
+          <p>A free starter edition with the one engine checklist, a first prompt template, and the playable Coin Catch sample. See the sprint before the complete workflow.</p>
+          <div class="price-row"><span class="price">Free</span><a class="buy" href="assets/downloads/mocton-game-studio-lite.zip" download>Get it free →</a></div>
+        </article>
+        <article class="card" data-cat="video-design">
+          <span class="tag">Game studio</span>
+          <h3>Mocton Game Studio Agent</h3>
+          <p>The complete workflow from game idea to playable demo: engine picker, module order, asset license gate, playtest proof, planner, and validation tests.</p>
+          <div class="price-row"><span class="price">$5</span><a class="buy" href="https://mocton.gumroad.com/" target="_blank" rel="noopener">Get it →</a></div>
+        </article>
+        <div class="cat-head" data-cat-head="growth"><h3>Growth</h3></div>
+        <article class="card" data-cat="growth">
+          <span class="tag">Monitoring</span>
+          <h3>Mocton PageChange Radar</h3>
+          <p>Watch competitor pages and prices with scheduled checks and change alerts, powered by a structured monitoring workflow.</p>
+          <div class="price-row"><span class="price">$5</span><a class="buy" href="https://mocton.gumroad.com/l/mocton-pagechange-radar" target="_blank" rel="noopener">Get it →</a></div>
+        </article>
+        <article class="card" data-cat="growth">
+          <span class="tag">Growth</span>
+          <h3>Mocton WhatsApp Lead to Booking</h3>
+          <p>Turn WhatsApp chats into booked appointments: lead capture, reminders, and follow up automation with tested flows.</p>
+          <div class="price-row"><span class="price">$5</span><a class="buy" href="https://mocton.gumroad.com/l/mocton-whatsapp-booking" target="_blank" rel="noopener">Get it →</a></div>
+        </article>
+        <article class="card" data-cat="growth">
+          <span class="tag">GEO</span>
+          <h3>GEO Visibility Kit</h3>
+          <p>Audit how AI answers mention your brand across ChatGPT, Gemini, and Perplexity with 30 scored prompt checks and a gap map.</p>
+          <div class="price-row"><span class="price">$5</span><a class="buy" href="https://mocton.gumroad.com/l/taldtp" target="_blank" rel="noopener">Get it →</a></div>
+        </article>
+        <article class="card" data-cat="growth">
+          <span class="tag">Growth</span>
+          <h3>Mocton Opportunity Radar</h3>
+          <p>Score market opportunities offline with a tested rubric, demand, competition, and build effort, before you commit.</p>
+          <div class="price-row"><span class="price">$5</span><a class="buy" href="https://mocton.gumroad.com/l/mocton-opportunity-radar" target="_blank" rel="noopener">Get it →</a></div>
         </article>
         <article class="card" data-cat="growth">
           <span class="tag">SEO</span>
@@ -695,29 +757,36 @@
           <p>A keyword to article system with cluster mapping, article structure, internal links, and quality checks.</p>
           <div class="price-row"><span class="price">$5</span><a class="buy" href="https://mocton.gumroad.com/l/mocton-seo-content-factory" target="_blank" rel="noopener">Get it →</a></div>
         </article>
-        <article class="card" data-cat="automation-code">
-          <span class="tag">DevOps</span>
-          <h3>Mocton DevOps Deploy Gate</h3>
-          <p>Deploy checklists, rollback plans, and postdeploy health verification before production traffic trusts you.</p>
-          <div class="price-row"><span class="price">$5</span><a class="buy" href="https://mocton.gumroad.com/l/mocton-devops-deploy-gate" target="_blank" rel="noopener">Get it →</a></div>
-        </article>
         <article class="card" data-cat="growth">
           <span class="tag">Growth</span>
           <h3>Mocton Lead Qualification Factory</h3>
           <p>Qualify leads with scoring rules, fit checks, and follow up paths that do not leak or stall.</p>
           <div class="price-row"><span class="price">$5</span><a class="buy" href="https://mocton.gumroad.com/l/mocton-lead-qualification-factory" target="_blank" rel="noopener">Get it →</a></div>
         </article>
-        <article class="card" data-cat="security">
-          <span class="tag">Ebook</span>
-          <h3>Duplicate Is Not Dead</h3>
-          <p>Original lessons from duplicate findings, with triage patterns and proof habits that keep good reports alive.</p>
-          <div class="price-row"><span class="price">$9</span><a class="buy" href="https://mocton.gumroad.com/l/duplicate-is-not-dead" target="_blank" rel="noopener">Get it →</a></div>
+        <div class="cat-head" data-cat-head="automation-code"><h3>Automation &amp; Code</h3></div>
+        <article class="card" data-cat="automation-code">
+          <span class="tag">Paperwork</span>
+          <h3>Mocton Personal Paperwork Agent</h3>
+          <p>Sort personal documents, deadlines, amounts, and reply drafts before paperwork becomes urgent.</p>
+          <div class="price-row"><span class="price">$5</span><a class="buy" href="https://mocton.gumroad.com/l/dryhh" target="_blank" rel="noopener">Get it →</a></div>
         </article>
-        <article class="card" data-cat="agents">
-          <span class="tag">Free</span>
-          <h3>Mocton Learning Roadmap</h3>
-          <p>13 AI agent topics in a free learning roadmap, from foundations to portfolio and scale.</p>
-          <div class="price-row"><span class="price">Free</span><a class="buy" href="learn.html">Start free →</a></div>
+        <article class="card" data-cat="automation-code">
+          <span class="tag">Automation</span>
+          <h3>n8n Lead Machine</h3>
+          <p>Lead enrichment, scoring, and follow up workflows ready to import into n8n, with node by node structure notes.</p>
+          <div class="price-row"><span class="price">$5</span><a class="buy" href="https://mocton.gumroad.com/l/ryfbd" target="_blank" rel="noopener">Get it →</a></div>
+        </article>
+        <article class="card" data-cat="automation-code">
+          <span class="tag">Code</span>
+          <h3>Mocton Code Review Test Gate</h3>
+          <p>Review code with test gates, risk checks, and proof requirements before merge, done means verified.</p>
+          <div class="price-row"><span class="price">$5</span><a class="buy" href="https://mocton.gumroad.com/l/mocton-code-review-test-gate" target="_blank" rel="noopener">Get it →</a></div>
+        </article>
+        <article class="card" data-cat="automation-code">
+          <span class="tag">DevOps</span>
+          <h3>Mocton DevOps Deploy Gate</h3>
+          <p>Deploy checklists, rollback plans, and postdeploy health verification before production traffic trusts you.</p>
+          <div class="price-row"><span class="price">$5</span><a class="buy" href="https://mocton.gumroad.com/l/mocton-devops-deploy-gate" target="_blank" rel="noopener">Get it →</a></div>
         </article>
       </div>
     </div>
@@ -1104,6 +1173,11 @@
         var show=okCat&&okText;
         c.hidden=!show;
         if(show)shown++;
+      });
+      grid.querySelectorAll('.cat-head').forEach(function(h){
+        var el=h.nextElementSibling, any=false;
+        while(el&&!el.classList.contains('cat-head')){if(!el.hidden)any=true;el=el.nextElementSibling;}
+        h.hidden=!any;
       });
       count.textContent='Showing '+shown+' of '+cards.length+' builds and products';
     }

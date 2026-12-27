@@ -5,7 +5,7 @@
 **Mocton Agency** is an independent digital studio building ready to run
 AI workflows and digital products, not raw prompts.
 
-Live site: **https://mocatob.github.io/mocton-agency/**
+Live site: **https://moctonagency.com/**
 
 This repository contains the official website: a dependency free static
 site with a 24 item build and product catalog (with filters and search),
@@ -101,7 +101,8 @@ No build step, no dependencies, no trackers.
 
 ## Contact
 
-- X: @moctonagency on X
+- Email: hello@moctonagency.com
+- Website: https://moctonagency.com/
 - X: https://x.com/moctonagency
 
 © 2026 Mocton Agency.

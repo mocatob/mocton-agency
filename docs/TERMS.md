@@ -2,7 +2,7 @@
 
 **Mocton Agency**
 Effective date: 22 December 2026
-Contact: @moctonagency on X
+Contact: hello@moctonagency.com
 
 These Terms of Use govern your access to the Mocton Agency website and
 repository (together, the "Site") and your use of Mocton digital products
@@ -110,4 +110,4 @@ How we handle personal information is described in our
 
 ## 11. Contact
 
-Questions about these terms: @moctonagency on X
+Questions about these terms: hello@moctonagency.com

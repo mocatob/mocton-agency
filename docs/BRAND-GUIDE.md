@@ -1,7 +1,7 @@
 # Mocton Brand Guide
 
 Effective date: 22 December 2026
-Contact: @moctonagency on X
+Contact: hello@moctonagency.com
 
 This guide describes the Mocton Agency brand so it stays consistent
 everywhere. It is a usage guide, not a claim of registered trademark
@@ -90,9 +90,9 @@ Do not:
 
 ## 8. Official channels
 
-- Website: https://mocatob.github.io/mocton-agency/
+- Website: https://moctonagency.com/
 - GitHub: https://github.com/mocatob/mocton-agency
 - X: https://x.com/moctonagency
 - Gumroad: https://mocton.gumroad.com/
 - Whop: https://whop.com/mocton/
-- X: @moctonagency on X
+- Email: hello@moctonagency.com

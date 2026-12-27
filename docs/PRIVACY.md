@@ -2,7 +2,7 @@
 
 **Mocton Agency**
 Effective date: 22 December 2026
-Contact: @moctonagency on X
+Contact: hello@moctonagency.com
 
 This Privacy Policy explains what personal information Mocton Agency
 collects through this website and repository (together, the "Site"), and
@@ -33,7 +33,7 @@ we can deliver the product, provide support, and keep sales records.
 
 ## 3. Email contact
 
-If you message us at @moctonagency on X, we receive your email address and
+If you email us at hello@moctonagency.com, we receive your email address and
 the contents of your message. We use that information only to reply to you,
 provide support, and handle your request.
 
@@ -71,7 +71,7 @@ anonymized where practical.
 
 Depending on where you live, you may have rights to access, correct, or
 delete personal information we hold about you, or to object to certain
-processing. To make a request, message @moctonagency on X. For information
+processing. To make a request, email hello@moctonagency.com. For information
 held by a sales platform, please also contact that platform directly, since
 it controls its own account and payment data.
 
@@ -89,4 +89,4 @@ updating the effective date above.
 
 ## 10. Contact
 
-Privacy questions or requests: @moctonagency on X
+Privacy questions or requests: hello@moctonagency.com

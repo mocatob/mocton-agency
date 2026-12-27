@@ -6,7 +6,7 @@ product packages.
 
 ## Reporting a vulnerability
 
-Message **@moctonagency on X** with the subject line starting with
+Email **hello@moctonagency.com** with the subject line starting with
 `[Security]`. Please include:
 
 - what you found and where (URL, product name, or file);

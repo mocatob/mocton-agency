@@ -2,7 +2,7 @@
 
 **Mocton Agency**
 Effective date: 22 December 2026
-Contact: @moctonagency on X
+Contact: hello@moctonagency.com
 
 This policy explains how refund requests for Mocton digital products are
 handled.
@@ -15,7 +15,7 @@ process, and those rules apply to purchases made on that platform. In many
 cases the fastest route is to request the refund through the platform where
 you bought the product.
 
-You can also contact us at @moctonagency on X and we will help you with
+You can also contact us at hello@moctonagency.com and we will help you with
 the request. Please include the platform you bought from, the product name,
 the purchase date, and the email address used for the purchase. Do not send
 full payment card details.
@@ -53,7 +53,7 @@ applicable law or the refund rights given by the selling platform.
 
 ## 4. How to request a refund
 
-1. Message @moctonagency on X, or use the refund option on the platform
+1. Email hello@moctonagency.com, or use the refund option on the platform
    where you purchased.
 2. Include the platform, product name, purchase date, purchase email, and a
    short description of the problem. Screenshots or error messages help us
@@ -68,9 +68,9 @@ provider.
 ## 5. Chargebacks
 
 If something is wrong with a purchase, please contact us first at
-@moctonagency on X so we can fix it or refund you. This is usually faster
+hello@moctonagency.com so we can fix it or refund you. This is usually faster
 than a chargeback through your bank.
 
 ## 6. Contact
 
-Refund questions: @moctonagency on X
+Refund questions: hello@moctonagency.com

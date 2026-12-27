@@ -2,7 +2,7 @@
 
 **Mocton Agency**
 Effective date: 22 December 2026
-Contact: @moctonagency on X
+Contact: hello@moctonagency.com
 
 This document explains how the Mocton name and logo may and may not be
 used. It is a usage guideline, not a claim of registered trademark status.
@@ -42,7 +42,7 @@ or your business.
 
 ## 3. Use that needs written permission
 
-Please contact @moctonagency on X for written permission before:
+Please contact hello@moctonagency.com for written permission before:
 
 - using the Mocton logo or brand assets in your own product, website,
   packaging, advertising, or merchandise;
@@ -75,4 +75,4 @@ When permission is given, please:
 
 ## 6. Questions
 
-Brand questions or permission requests: @moctonagency on X
+Brand questions or permission requests: hello@moctonagency.com

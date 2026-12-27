@@ -1,7 +1,7 @@
 # Mocton Agency Legal Documents
 
 Effective date: 22 December 2026
-Contact: @moctonagency on X
+Contact: hello@moctonagency.com
 
 - [Terms of Use](TERMS.md)
 - [Privacy Policy](PRIVACY.md)

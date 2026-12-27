@@ -5,9 +5,9 @@ a human, in the same thread you started.
 
 ## Contact
 
-- X: **@moctonagency on X**
+- Email: **hello@moctonagency.com**
+- Website: https://moctonagency.com/
 - X: https://x.com/moctonagency
-- Website: https://mocatob.github.io/mocton-agency/
 
 We reply as fast as we honestly can. There is no 24/7 support desk and
 no guaranteed response time, if something is urgent, say so in the

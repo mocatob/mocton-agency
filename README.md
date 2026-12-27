@@ -8,7 +8,7 @@ AI workflows and digital products, not raw prompts.
 Live site: **https://mocatob.github.io/mocton-agency/**
 
 This repository contains the official website: a dependency free static
-site with a 20 item build and product catalog (with filters and search),
+site with a 24 item build and product catalog (with filters and search),
 an autoplaying showcase slider, live in browser demos, Services and
 About sections, and links to the official stores.
 
@@ -16,7 +16,7 @@ About sections, and links to the official stores.
 
 One package per problem, validated and test run before listing:
 
-- **Security**, Mocton Bug Hunter, Mocton Thirteen Vault,
+- **Security**, Mocton Bug Hunter, Duplicate Is Not Dead ebook, Mocton Learning Roadmap (free),
   Report That Gets Paid, Mocton SignGuard (open build)
 - **Agents**, Mocton Agent Shield Audit, Mocton Agent Operator Kit,
   Mocton Agent Autopilot OS
@@ -29,8 +29,8 @@ One package per problem, validated and test run before listing:
   Mocton Code Review Test Gate, Mocton DevOps Deploy Gate
 
 Showcase slides are animated mockups of the workflow logic, and example
-scores are labelled as examples. Prices on the site are Gumroad prices;
-other stores may differ.
+scores are labelled as examples. Workflow packages are $5, Bug Hunter is $25, the ebook is $9,
+and the learning roadmap is free.
 
 ## Live demos
 

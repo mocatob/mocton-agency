@@ -200,7 +200,8 @@
   .step h3{margin:14px 0 8px;font-size:19px}
   .step p{color:var(--muted);font-size:15px}
   /* stores */
-  .stores{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .stores{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .magnet-card + .magnet-card{margin-top:20px}
   .store{border:1px solid var(--line);border-radius:var(--radius);padding:28px;background:var(--panel)}
   .store h3{font-size:21px;margin-bottom:8px}
   .store p{color:var(--muted);font-size:15px;margin-bottom:18px}
@@ -338,7 +339,7 @@
         <h1>Ready to run AI workflows <span class="lime">not raw prompts</span></h1>
         <p class="lead">Mocton Agency packages complete, tested workflows for security research, agent operations, video, SEO, and lead generation. Download, run, and get structured output you can actually use.</p>
         <div class="cta-row">
-          <a class="btn btn-lime" href="#free">Get Bug Hunter Lite free</a>
+          <a class="btn btn-lime" href="#free">Get free Lite kits</a>
           <a class="btn btn-ghost" href="#products">Browse products</a>
           <a class="btn btn-ghost" href="https://mocton.gumroad.com/" target="_blank" rel="noopener">Gumroad store</a>
         </div>
@@ -369,6 +370,26 @@
           <a class="btn btn-ghost" href="https://whop.com/mocton/mocton-bug-hunter-lite/" target="_blank" rel="noopener">Get it free on Whop</a>
           <a class="btn btn-ghost" href="https://moctonagency.itch.io/mocton-bug-hunter-lite" target="_blank" rel="noopener">Get it free on itch.io</a>
           <p class="magnet-note">Lite is free. The complete Bug Hunter workflow is $25.</p>
+        </div>
+      </div>
+      <div class="magnet-card">
+        <img class="magnet-logo" src="assets/icon-mocton.png" width="512" height="512" alt="Mocton Agency logo">
+        <div>
+          <p class="eyebrow">Free starter kit</p>
+          <h2>Start with Mocton Game Studio Lite</h2>
+          <p>Build one playable slice before assets and audio enter the picture. Pick one engine, fill the core loop checklist, send the starter prompts, and play the included Coin Catch sample.</p>
+          <div class="magnet-points" aria-label="Included in Game Studio Lite">
+            <span>One engine checklist</span>
+            <span>Core loop plan</span>
+            <span>Starter prompts</span>
+            <span>Coin Catch sample</span>
+          </div>
+        </div>
+        <div class="magnet-actions">
+          <a class="btn btn-lime" href="assets/gs-lite.b64.txt" data-lite-download>Get it free here</a>
+          <a class="btn btn-ghost" href="demos/coin-catch.html">Play Coin Catch</a>
+          <a class="btn btn-ghost" href="https://mocton.gumroad.com/" target="_blank" rel="noopener">Complete edition $5</a>
+          <p class="magnet-note">Lite is free. The complete Game Studio workflow is $5.</p>
         </div>
       </div>
     </div>
@@ -628,7 +649,7 @@
           <span class="tag">Free starter kit</span>
           <h3>Mocton Bug Hunter Lite</h3>
           <p>A free starter edition with scope, recon, duplicate, evidence, and report templates. See the proof system in action before the complete workflow.</p>
-          <div class="price-row"><span class="price">Free</span><a class="buy" href="https://mocton.gumroad.com/l/bughunterlite" target="_blank" rel="noopener">Get it free →</a></div>
+          <div class="price-row"><span class="price">Free</span><a class="buy" href="https://mocton.gumroad.com/l/bughunterlite" target="_blank" rel="noopener">Gumroad free →</a><a class="buy" href="https://whop.com/mocton/mocton-bug-hunter-lite/" target="_blank" rel="noopener">Whop free →</a><a class="buy" href="https://moctonagency.itch.io/mocton-bug-hunter-lite" target="_blank" rel="noopener">itch.io free →</a></div>
         </article>
         <article class="card" data-cat="security">
           <span class="tag">Security</span>
@@ -938,7 +959,7 @@
         <div>
           <p>Mocton Agency is an independent digital studio building ready to run AI workflows, security research tooling, and automation systems. The catalog on this page is the work: twenty builds and products, each packaged around one concrete problem.</p>
           <p>We do not sell raw prompts, invented testimonials, or income promises. Showcase slides are animated mockups of the workflow logic, live demos run locally in your browser, and example scores are labelled as examples. If a claim cannot be verified, it does not go on this site.</p>
-          <p>Products are sold through Gumroad, Whop, and Agensi, where checkout, delivery, and refunds follow each platform's rules. Custom work starts with an email brief.</p>
+          <p>Products are sold through Gumroad, Whop, Agensi, and itch.io, where checkout, delivery, and refunds follow each platform's rules. Custom work starts with an email brief.</p>
           <div class="cta-row">
             <a class="btn btn-lime" href="mailto:hello@moctonagency.com">Contact Mocton</a>
             <a class="btn btn-ghost" href="https://github.com/mocatob/mocton-agency" target="_blank" rel="noopener">Open source site code</a>
@@ -977,6 +998,11 @@
           <p>Skill format editions of Mocton workflows on the Agensi marketplace.</p>
           <a class="btn btn-ghost" href="https://www.agensi.io/skills/mocton-bug-hunter" target="_blank" rel="noopener">Open Agensi</a>
         </div>
+        <div class="store">
+          <h3>itch.io</h3>
+          <p>Free Lite starter kits and game tools on the Mocton itch.io page.</p>
+          <a class="btn btn-ghost" href="https://moctonagency.itch.io/mocton-bug-hunter-lite" target="_blank" rel="noopener">Open itch.io</a>
+        </div>
       </div>
     </div>
   </section>
@@ -998,7 +1024,7 @@
         </details>
         <details>
           <summary>Which store should I buy from?</summary>
-          <p>Any of the official stores above. Gumroad carries the full catalog, Whop keeps files and updates together, and Agensi offers skill format editions. Prices can differ by platform.</p>
+          <p>Any of the official stores above. Gumroad carries the full catalog, Whop keeps files and updates together, Agensi offers skill format editions, and itch.io carries free Lite starter kits. Prices can differ by platform.</p>
         </details>
         <details>
           <summary>Do you take custom work?</summary>
@@ -1035,6 +1061,7 @@
         <a href="https://mocton.gumroad.com/" target="_blank" rel="noopener">Gumroad</a>
         <a href="https://whop.com/mocton/" target="_blank" rel="noopener">Whop</a>
         <a href="https://www.agensi.io/skills/mocton-bug-hunter" target="_blank" rel="noopener">Agensi</a>
+        <a href="https://moctonagency.itch.io/mocton-bug-hunter-lite" target="_blank" rel="noopener">itch.io</a>
         <a href="https://github.com/mocatob/mocton-agency" target="_blank" rel="noopener">GitHub</a>
         <a href="https://x.com/moctonagency" target="_blank" rel="noopener">X</a>
       </div>
